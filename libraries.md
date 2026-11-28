@@ -109,6 +109,7 @@ Most OpenMusic libraries can be found and downloaded from [https://github.com/op
 |[OM-pd](https://github.com/charlesneimog/OM-pd) | Interface with PureData  | Charles Neimog, 2022|
 |[GA](https://github.com/governoladro/GA) | GA library is for the generation of musical phrases with genetic algorithms in OpenMusic  | Andrea Taroppi, 2023|
 |[omsib](https://github.com/PHRaposo/omsib) | Export scores from OpenMusic to Avid Sibelius Software | Paulo Henrique Raposo, 2024|
+|[om-cywin](https://github.com/cywinskitomek-gh/om-cywin) | A general-purpose toolbox for algorithmic composition in OpenMusic | Tomasz Cywiński, 2026|
 
 <br>
 
