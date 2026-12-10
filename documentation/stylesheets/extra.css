@@ -1,0 +1,4 @@
+/* hide empty header rows of tables that had no title row */
+.md-typeset table:not([class]) thead:not(:has(th:not(:empty))) { display: none; }
+.md-typeset img { max-width: 100%; }
+.md-typeset kbd { font-size: .8em; }

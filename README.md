@@ -8,9 +8,9 @@ The <a href="https://github.com/openmusic-project/" target="_blank">openmusic-pr
 
 - [OpenMusic](openmusic) main application (downloads, sources, info...)
 
-- [OpenMusic Documentation](https://openmusic-project.github.io/openmusic/doc/om-manual/OM-Documentation)
+- [OpenMusic Documentation](https://openmusic-project.github.io/documentation/) : user manual, tutorials, function reference and library manuals
 
-- [OpenMusic Tutorials](https://openmusic-project.github.io/openmusic/doc/Tutorials/index)
+- [OpenMusic Tutorials](https://openmusic-project.github.io/documentation/OM-Tutorials/)
 
 - [OpenMusic Libraries](https://openmusic-project.github.io/libraries) : an extended set of add-on features for computer-assisted composition
 

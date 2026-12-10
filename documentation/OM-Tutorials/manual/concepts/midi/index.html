@@ -1,0 +1,4985 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://openmusic-project.github.io/documentation/OM-Tutorials/manual/concepts/midi/">
+      
+      
+        <link rel="prev" href="../maquettes/">
+      
+      
+        <link rel="next" href="../preferences/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Midi and OpenMusic - IRCAM OpenMusic Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#concepts-midi" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../.." title="IRCAM OpenMusic Documentation" class="md-header__button md-logo" aria-label="IRCAM OpenMusic Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IRCAM OpenMusic Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Midi and OpenMusic
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../OM-Documentation/OM-Documentation/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OpenMusic
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM Tutorials
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../OM-Libraries/Index/OM-Libraries/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM Libraries
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../OM-Libraries/OM-Chant/OM-Chant/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM-Chant
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../OMChroma-Documentation/OMChroma/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OMChroma
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../ML2-EN/ML2-Doc-EN/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Musique Lab 2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../OM-Documentation/glossary/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Glossary
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="IRCAM OpenMusic Documentation" class="md-nav__button md-logo" aria-label="IRCAM OpenMusic Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    IRCAM OpenMusic Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../OM-Documentation/OM-Documentation/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenMusic
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Tutorials
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OM Tutorials
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-01/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Using Musical Objects I
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-10/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Playing MIDI I
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-11/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Using Aleatoric Elements
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-14/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Flow Control I: Predicates
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-15/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Flow Control II: Loops
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-17/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Using Musical Objects II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-19/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Breakpoint Functions
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-22/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. OM Music objects Chord-seq and Voice
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-28/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Playing MIDI II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-30/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Using Musical Objects III
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-32/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. The Maquette
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-34/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Lambda Functions
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-36/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Flow Control III: More Loops!
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-38/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Flow Control IV: Recursive Functions
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-40/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. The Maquette II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-42/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16. Classes and Inheritance I
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../tutorial-44/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17. Classes and Inheritance II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_19" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_19" id="__nav_3_19_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Manual (OM 4.6)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_19_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_19">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User Manual (OM 4.6)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../quicktour/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_19_4" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Concepts
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3_19_4" id="__nav_3_19_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="3" aria-labelledby="__nav_3_19_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_19_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OM Concepts
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../mcl/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Macintosh Common Lisp
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../workspace/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    The Workspace
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../patches/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patches
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../packages/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Packages
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../globals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Globals
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../data-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Types
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../rhythm-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Rhythm Trees
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Functions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../classes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Classes, Instances, and Factories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../maquettes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Maquettes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Midi and OpenMusic
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Midi and OpenMusic
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction-to-midi-in-openmusic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Introduction to MIDI in OpenMusic
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#basic-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic concepts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Basic concepts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#midi-messages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI messages
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#about-midi-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        About MIDI events
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="About MIDI events">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#note-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Note events
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#control-change-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Control Change events
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#program-change-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Program Change Events
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pitchbend-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pitchbend events
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-midi-in-openmusic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using MIDI in OpenMusic
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sending-midi-events-with-simple-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sending MIDI events with simple functions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sel-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selection tools
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-settings-controller" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Settings Controller
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#midfiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI Files
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MIDI Files">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-midifile-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The MidiFile box
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#saving-openmusic-objects-in-midi-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Saving OpenMusic objects in MIDI files
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#midifile-informations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MidiFile informations
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#midevents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI Events
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MIDI Events">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-midievent-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The MidiEvent box
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#processing-midievents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Processing MidiEvents
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#midi-sequences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI sequences
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MIDI sequences">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-eventmidi-seq-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The EventMidi-seq box
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-midi-sequences-for-musical-objects-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using Midi sequences for musical objects operations
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#midi-continuous-controllers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI Continuous Controllers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MIDI Continuous Controllers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-midicontrol-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The MidiControl box
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#continuous-controllers-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Continuous controllers values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creating-midicontrols" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating MidiControls
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tempo-and-measures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tempo and Measures
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tempo and Measures">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-tempo-map-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Tempo-Map box
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#improving-quantification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Improving quantification
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#midishare-midi-events-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MidiShare MIDI events table
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preferences/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preferences
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../libraries/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Libraries
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../editors/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Editors
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../reference/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Function Reference
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../reference/classes/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Class Reference
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../OM-Libraries/Index/OM-Libraries/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Libraries
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../OM-Libraries/OM-Chant/OM-Chant/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM-Chant
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../OMChroma-Documentation/OMChroma/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OMChroma
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../ML2-EN/ML2-Doc-EN/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Musique Lab 2
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../OM-Documentation/glossary/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#introduction-to-midi-in-openmusic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Introduction to MIDI in OpenMusic
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#basic-concepts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Basic concepts
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Basic concepts">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#midi-messages" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI messages
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#about-midi-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        About MIDI events
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="About MIDI events">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#note-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Note events
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#control-change-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Control Change events
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#program-change-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Program Change Events
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pitchbend-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Pitchbend events
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-midi-in-openmusic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using MIDI in OpenMusic
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sending-midi-events-with-simple-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sending MIDI events with simple functions
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sel-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Selection tools
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-settings-controller" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Settings Controller
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#midfiles" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI Files
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MIDI Files">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-midifile-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The MidiFile box
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#saving-openmusic-objects-in-midi-files" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Saving OpenMusic objects in MIDI files
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#midifile-informations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MidiFile informations
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#midevents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI Events
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MIDI Events">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-midievent-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The MidiEvent box
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#processing-midievents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Processing MidiEvents
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#midi-sequences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI sequences
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MIDI sequences">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-eventmidi-seq-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The EventMidi-seq box
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#using-midi-sequences-for-musical-objects-operations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using Midi sequences for musical objects operations
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#midi-continuous-controllers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI Continuous Controllers
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="MIDI Continuous Controllers">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-midicontrol-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The MidiControl box
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#continuous-controllers-values" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Continuous controllers values
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creating-midicontrols" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating MidiControls
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tempo-and-measures" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Tempo and Measures
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Tempo and Measures">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-tempo-map-box" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Tempo-Map box
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#improving-quantification" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Improving quantification
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#midishare-midi-events-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MidiShare MIDI events table
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="concepts-midi">Midi and OpenMusic<a class="headerlink" href="#concepts-midi" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-to-midi-in-openmusic">Introduction to MIDI in OpenMusic<a class="headerlink" href="#introduction-to-midi-in-openmusic" title="Permanent link">&para;</a></h2>
+<p>MIDI (Musical Instrument Digital Interface) is a music industry standard communication protocol that enables MIDI instruments and sequencers (or computers)to communicate. It can be considered as a set of musical commands messages which electronic instruments send to control each other.</p>
+<p>In OpenMusic, the musical objects are played (or recorded) with MIDI using the MidiShare library. In a basic configuration, MIDI messages sent by OpenMusic (via MidiShare) are recieved and played by the default computer built-in MIDI device (QuickTime). However, other MIDI instrument (like synthesisers, expanders, samplers,...) can be connected to the application (see Midishare documentation in ports setup section).</p>
+<p>The OpenMusic MIDI toolkit will allow you to control directly the communication between OpenMusic and MIDI instruments, with a set of tools for analysis, filtering, conversions and control of MIDI data.</p>
+<p>All MIDI objects and functions are to be found in the Music/Midi menu.</p>
+<h2 id="basic-concepts">Basic concepts<a class="headerlink" href="#basic-concepts" title="Permanent link">&para;</a></h2>
+<h3 id="midi-messages">MIDI messages<a class="headerlink" href="#midi-messages" title="Permanent link">&para;</a></h3>
+<p>All MIDI communication is based on messages called events. When a sequence of notes is played, it's first internally converted into a sequence of MIDI events. These MIDI events are then sent to the MIDI instrument to be interpreted. So it's important to understand what a MIDI Event message is made of. The MidiShare library provides a high level set of attributes used to define MIDI events. These attributes are the values we will deal with while working with MIDI :</p>
+<p><strong>a) Date :</strong></p>
+<p>Is the date when the MIDI event is supposed to be sent.</p>
+<p>In OpenMusic's default configuration, units for dates are miliseconds. (1000 units per quarter note, tempo 60 bpm = 1 quarter note / second)</p>
+<p><strong>b) Port :</strong></p>
+<p>Each <code>MidiEvent</code> is sent to a particular port (port 0 by default), where it will be recieved by the MIDI device(s) connected to this port. (see Midishare documentation in ports setup section)</p>
+<p><strong>c) Reference number :</strong></p>
+<p>The reference number can be used to determine a device reference ID, but it's generally used in Midi files to determine the differents song tracks (usually one track per instrument).</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Track 0 is generally used for Tempo and metric informations (events of type Tempo, TimeSignature,...) which can not be applyed to a single track.</p>
+</div>
+<p><strong>d) Channel :</strong></p>
+<p>MIDI provides 16 different channels in standard. All MIDI events are adressed to one single channel (1 - 16). However some particular events (called "Meta-events") doesn't affect only one channel; in this case channel number is ignored.</p>
+<p><strong>e) Event type :</strong></p>
+<p>The event type is an identifier for the type of MIDI message.</p>
+<p>Annex 1 is a table of all MidiShare events types</p>
+<p><strong>f) Fields :</strong></p>
+<p>The value(s) sent for the event. Number of fields depends on the event type. For example, for a "KeyOn" event, values sent are pitch and velocity, etc.</p>
+<p>The annex table describe fields of each MIDI events type.</p>
+<h3 id="about-midi-events">About MIDI events<a class="headerlink" href="#about-midi-events" title="Permanent link">&para;</a></h3>
+<p>In this section we will explain some of the most important features regarding MIDI events.</p>
+<h4 id="note-events">Note events<a class="headerlink" href="#note-events" title="Permanent link">&para;</a></h4>
+<p>We call Note Events Midishare events of type KeyOn, KeyOff, and Note</p>
+<p>(the type Note event is internally converted into a KeyOn event followed by a keyOff event after a corresponding delay according to the Note duration).</p>
+<p>In fact, while converting MIDI files or sequences in OpenMusic, it is these kind of events that are dealt with (For voice and poly, we also consider tempo and time signature MIDI events). In multi-seq or poly conversion, track number of the event determine the voice in which the notes will be displayed.</p>
+<h4 id="control-change-events">Control Change events<a class="headerlink" href="#control-change-events" title="Permanent link">&para;</a></h4>
+<p>The Control Change events (type CtrlChange) set values for the instrument channel controls. The first field of a Control Change event is a control number which specify which controller we want to set. A list of standard controllers numbers is provided (<a href="#sel-tools">see Selection Tools</a>). The second field of the event is the controller's value setting (0 - 127).</p>
+<p>There can be continuous controllers, on/off switch controllers, data controllers, or undefined controllers. Not all controllers are implemented by transmitting devices. On/off switch controllers are considered as Off for value 64 and On for value &gt; 64. Some Continuous controllers (number 0 to 31) accept fine settings, with 7 bits of additionnal definition (called LSB value) in an extra controller (number 32 to 63).</p>
+<h4 id="program-change-events">Program Change Events<a class="headerlink" href="#program-change-events" title="Permanent link">&para;</a></h4>
+<p>Program Change events (type ProgChange) set a specific instrumental timbre or sound for the channel it's adressed to. The General MIDI standard bank of 128 timbres and sound can be used to choose the desired sound. (<a href="#sel-tools">see Selection tools</a>)</p>
+<h4 id="pitchbend-events"><code>Pitchbend</code> events<a class="headerlink" href="#pitchbend-events" title="Permanent link">&para;</a></h4>
+<p>Pitch Bend events (type <code>Pitchbend</code> or <code>Pitchwheel</code>) set the Pitch Bend Controller of a MIDI Channel. This control has 14 bits resolution (-8192 to 8191). However, OpenMusic MIDI tools provide using both 7 bits (-64 to 63) or 14 bits resolution.</p>
+<p>The sensitivity (pitch range) of the Pitch Bend depends on the MIDI recieving device. In most cases, it's a 2 tone range.</p>
+<p>e.g. : If pitch range = 2 tones (-1 to +1), with 7 bits resolution (-64 to 63), value 32 represent a 1 semi-tone upper bending.</p>
+<p>For using microtones in openMusic, We use Pitch Bend settings to detune some midichannels. Micro tonals notes will then be dispached in the corresponding micro-tuned channels. See details in <a href="../../../tutorial-10/">OM Tutorial Playing MIDI</a>.</p>
+<h3 id="using-midi-in-openmusic">Using MIDI in OpenMusic<a class="headerlink" href="#using-midi-in-openmusic" title="Permanent link">&para;</a></h3>
+<p>Notes can be considered as MIDI objects.</p>
+<p>In Notes, Chords, Chord-seq, and other score editors, each note has its own MIDI channel. That means that the event sent for playing this note will be sent to this channel, to which can correspond any particular setting (instrumental timbre, <code>volume</code>, effects, <code>pitchbend</code>,...). Changing the note's channel is equivalent to change the MIDI event's channel.</p>
+<p>The same thing exists for MIDI ports. The MIDI port determines thru which port the events will be sent. Then the MIDI devices connected to this port will recieve the MIDI message. It's an important setting to consider if you want to play with one or more external MIDI devices. The MIDI port can also be set for each Note.</p>
+<p>Score editors also have a record function, with a InPort parameter. This one determines the port from which will be sent messages for MIDI recording. Eventual remote keyboard must be connected to this port.</p>
+<p>See MidiShare port setup for MIDI ports configuration in MidiShare's own documentation.</p>
+<p><strong>Objects conversions</strong> :</p>
+<p>Objects containing compatible MIDI informations can be processed with MIDI we'll see in this documentation the use of a special method <code>get-midievents</code> which extracts MIDI events from them.</p>
+<p>MIDI and Musical objects (<code>MidiFile</code>, <code>EventMidi-seq</code>, Chord-seq, Voice, ...) can be converted into one another, provided they contain some compatible data, by simply connecting the "self" output slot of an object with the "self" input slot of another.</p>
+<h2 id="sending-midi-events-with-simple-functions">Sending MIDI events with simple functions<a class="headerlink" href="#sending-midi-events-with-simple-functions" title="Permanent link">&para;</a></h2>
+<p>Some MIDI functions send MIDI events when they are evaluated. Such evaluations will modify MIDI playing device state. One of the input is a MIDI channel or list of channels on which the event will be sent. Other optionnal input is MIDI port. If no port is specified, the event will be sent to the default MIDI port.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="send-functions" src="../../../figures/concepts/midi/send-functions.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>
+<p><code>midi-o</code> : General output function. Sends input to the serial modem port.</p>
+</li>
+<li>
+<p><code>pitchbend</code>/<code>pitchwheel</code> : Send <code>Pitchbend</code> events (Change tuning of MIDI instrument)</p>
+<p>Pitchweel use 14 bits precision (-8192 to 8191)</p>
+<p><code>Pitchbend</code> use 7 bits precision (-64 to 63)</p>
+<p>Used to set micro tones : see <a href="../../../tutorial-10/">OpenMusic tutorial "Playing MIDI"</a>.</p>
+</li>
+<li>
+<p><code>ctrlchg</code> : Sends control change events. Parameters of a Control Change event are a controller number and a value (0-127). For example (10 64) stands for "set controller 10 (pan) to 64 (middle)".</p>
+</li>
+<li>
+<p><code>volume</code> : Sends <code>volume</code> event with a <code>volume</code> value.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p><code>volume</code> is a particular Control Change event (controller number 7)</p>
+</div>
+</li>
+<li>
+<p><code>pgmout</code> : Sends Program Change events with a program number (0 - 127)</p>
+<p>Used to set instrumental timbre to be applyed to different MIDI channels.</p>
+<p>(see <a href="../../../tutorial-10/">OpenMusic tutorial "Playing MIDI"</a>).</p>
+</li>
+<li>
+<p><code>aftertouch</code> : sends a channel pressure event with pressure value.</p>
+</li>
+<li>
+<p><code>polykeypres</code> : sends a key pressure event with pressure and pitch values.</p>
+</li>
+<li>
+<p><code>sysex</code> : Sends a system exclusive message.</p>
+</li>
+<li>
+<p><code>midi-reset</code> : Resets default MIDI settings</p>
+</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Selection Tools (section 4) can make the use of these functions easier...</p>
+</div>
+<p><em>(see the patch "01-midievents" MIDI " included in the folder "midi tutorial" in "OMWorkspace")</em></p>
+<h2 id="sel-tools">Selection tools<a class="headerlink" href="#sel-tools" title="Permanent link">&para;</a></h2>
+<p>For easier access to Midi objects and functions, some "menu-functions" allow to choose parameters with their standard names internally converted into corresponding integer values.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="selection-tools" src="../../../figures/concepts/midi/selection-tools.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><code>gm-program</code> : select a MIDI program (General MIDI specifications)</li>
+<li><code>gm-drumnote</code> : selects the note corresponding to a drum element (General MIDI)</li>
+<li><code>control-change</code> : select a control change number</li>
+<li><code>ms-event</code> : select a MidiShare Event type number</li>
+</ul>
+<p>Examples :</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="selection-ex" src="../../../figures/concepts/midi/selection-ex.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><em>(1) : Select the instrument timber to set to a MIDI channel.</em></p>
+<p><em>(2) : Select the controller number for a Control Change message.</em></p>
+<p><em>(3) : Select the pitch of a Note supposed to play a drum element (channel 10 is usually reserved for drums.</em>)</p>
+<p>We will see further on the practical parametric capabilities of these tools regarding objects and functions settings.</p>
+<h2 id="the-settings-controller">The Settings Controller<a class="headerlink" href="#the-settings-controller" title="Permanent link">&para;</a></h2>
+<p>The Settings-Ctrl class is a visual MIDI controller for MIDI settings.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="controller-Box" src="../../../figures/concepts/midi/controller-Box.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Input slots determine :</p>
+<ul>
+<li>MIDI Outport</li>
+<li>Number of tracks in the console table</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="controller" src="../../../figures/concepts/midi/controller.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>In this console, the main MIDI controllers can be set. For each track, a channel, a MIDI program (using General MIDI standard specifications), pan, <code>volume</code>, pitch bend, and two extra choosable controllers could be set.</p>
+<p>Settings are sent by pressing the "space" key while the controller is active.</p>
+<p>The Settings-Ctrl can also be considered as a MIDI object. It can be put in a maquette to initialize or change MIDI settings.</p>
+<h2 id="midfiles">MIDI Files<a class="headerlink" href="#midfiles" title="Permanent link">&para;</a></h2>
+<h3 id="the-midifile-box">The <code>MidiFile</code> box<a class="headerlink" href="#the-midifile-box" title="Permanent link">&para;</a></h3>
+<p>The <code>MidiFile</code> is a file containing a sequence of MIDI events.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="midifile" src="../../../figures/concepts/midi/midifile.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Evaluating the box will open a file-chooser dialog to select a MIDI file to open.</p>
+<p>The <code>MidiFile</code> box have a specific MIDI Editor :</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="midieditor" src="../../../figures/concepts/midi/midieditor.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>In this editor, each MIDI track is represented with a different color.</p>
+<h3 id="saving-openmusic-objects-in-midi-files">Saving OpenMusic objects in MIDI files<a class="headerlink" href="#saving-openmusic-objects-in-midi-files" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="saveasmidi" src="../../../figures/concepts/midi/saveasmidi.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>All Musical and MIDI objects (including maquettes) can be stored in a <code>MidiFile</code>, using the <code>save-as-midi</code> method, or by connecting them to the <code>MidiFile</code> box input.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="saveasmidi-ex" src="../../../figures/concepts/midi/saveasmidi-ex.png" /></td>
+</tr>
+<tr>
+<td>Saving a multi-seq and a settings-ctrl in a midi file</td>
+</tr>
+</tbody>
+</table>
+<h3 id="midifile-informations"><code>MidiFile</code> informations<a class="headerlink" href="#midifile-informations" title="Permanent link">&para;</a></h3>
+<p>MIDI events processing can be done by using the <code>get-midievents</code> method (see<a href="#midevents"><code>MidiEvent</code>s section</a>). However, some special methods output specific informations from <code>MidiFile</code>s :</p>
+<ul>
+<li>Notes</li>
+</ul>
+<p>The <code>get-midi-notes</code> method returns a matrix of notes. Each list of the matrix is a track containing notes. A note is a list (pitch offset duration velocity channel).</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="getmidinotes" src="../../../figures/concepts/midi/getmidinotes.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><code>MidiFile</code>s can be coneverted into musical sequences or superpositions (chord-seq, multi-seq,...), which is another way to extract note informations from <code>MidiFile</code>s.</p>
+<ul>
+<li>Lyrics</li>
+</ul>
+<p>Some MIDI files contain events of type Lyrics in which we can read eventual lyrics of the file song. The <code>get-mf-lyrics</code> extracts all these lyrics into a single string.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="getlyrics" src="../../../figures/concepts/midi/getlyrics.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="midevents">MIDI Events<a class="headerlink" href="#midevents" title="Permanent link">&para;</a></h2>
+<h3 id="the-midievent-box">The <code>MidiEvent</code> box<a class="headerlink" href="#the-midievent-box" title="Permanent link">&para;</a></h3>
+<p>The <code>MidiEvent</code> box represents a single MIDI event in OpenMusic.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="midievent" src="../../../figures/concepts/midi/midievent.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>As explained in section 2, <code>MidiEvent</code> class slots are: type, date, track, port, channel, and fields.</p>
+<p>In-popup-menus and selection tools (<a href="#sel-tools">see Selection Tools</a>) can help to set <code>MidiEvent</code> inputs slots.</p>
+<p>A <code>MidiEvent</code> can be played (sent to MIDI outport) by pressing "P" key while its box is selected.</p>
+<p>A <code>MidiEvent</code> can also be used, like any other MIDI (or musical) object in a maquette.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>If a date is assigned to a <code>MidiEvent</code>, it will be sent in milliseconds at a corresponding time after play is selected.</p>
+</div>
+<p>Example :</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="usinmidievents" src="../../../figures/concepts/midi/usinmidievents.png" /></td>
+</tr>
+<tr>
+<td>A chord-seq put in a maquette with two <code>MidiEvent</code>s for changing MIDI program</td>
+</tr>
+</tbody>
+</table>
+<h3 id="processing-midievents">Processing <code>MidiEvent</code>s<a class="headerlink" href="#processing-midievents" title="Permanent link">&para;</a></h3>
+<p>Mostly all types of MIDI or musical objects (chord-seq, voice, note, eventmidi-seq, midifile, settings-ctrl,...) can be converted into a list of <code>MidiEvent</code>s using the method <code>get-midievents</code>. It's a very useful function, since it allows all kinds of conversions and "MIDI processing" of objects.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="getmidievents" src="../../../figures/concepts/midi/getmidievents.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>This function has an optional input in which can be connected a lambda test function for <code>MidiEvent</code>s. Using this test, <code>MidiEvent</code>s extracted from an object can be filtered.</p>
+<p>Here are some functions that can be used to filter <code>MidiEvent</code>s :</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="tests" src="../../../figures/concepts/midi/tests.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><code>test-date</code> : tests if <code>MidiEvent</code>s occur between a min date and a max date.</li>
+<li><code>test-type</code> : tests the <code>MidiEvent</code> type.</li>
+<li><code>test-track</code> : tests the <code>MidiEvent</code> track.</li>
+<li><code>test-port</code> : tests the <code>MidiEvent</code> port.</li>
+<li><code>test-channel</code> : tests the <code>MidiEvent</code> channel.</li>
+<li><code>midievent-filter</code> : various tests on <code>MidiEvent</code> slots (type, track, port, channel).</li>
+</ul>
+<p>Example :</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="test-ex" src="../../../figures/concepts/midi/test-ex.png" /></td>
+</tr>
+<tr>
+<td>A test on <code>MidiEvent</code>'s channel</td>
+</tr>
+</tbody>
+</table>
+<p>Now let's use these test functions to filter MIDI events extracted from a container with <code>get-midievents</code>.</p>
+<p>In this example, we are applying a filter to all <code>MidiEvent</code>s from a <code>MidiFile</code> with the same test as in the previous example :</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="getmidievents-ex1" src="../../../figures/concepts/midi/getmidievents-ex1.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><code>get-midievents</code> outputs a list containing all <code>MidiEvent</code>s which channel is equal to 1.</p>
+<p>The test function is a parameter of get-midievent, therefore it must be a lambda function and have only one free input (for the <code>MidiEvent</code>s to be tested).</p>
+<p>The output list can be saved as a new <code>MidiFile</code>, or stored in a <code>EventMidi-seq</code> object.</p>
+<p>For complex filtering functions, a patch (set as a lambda function, with a single free input) can also be plugged to the <code>get-midievents</code> test input for complex filtering functions, a patch:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="getme-ex2" src="../../../figures/concepts/midi/getme-ex2.png" /></td>
+</tr>
+<tr>
+<td><code>MidiEvent</code>s of a <code>MidiFile</code> filtered with a test-patch</td>
+</tr>
+</tbody>
+</table>
+<p>This is an example of what could be inside the test patch (extract from tutorial patch filters) :</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="getme-patch-ex" src="../../../figures/concepts/midi/getme-patch-ex.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Some MIDI events types are called "textual" (typeSeqName, typeInstrumentName, typeLyrics, typeCopyright, ...). It means that their content (fields) is a textual coded information. To translate these fields into text, use the <code>me-textinfo</code> method. It can be applyed to <code>MidiEvent</code>s or <code>MidiEvent</code>s lists.</p>
+</div>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="me-textinfo" src="../../../figures/concepts/midi/me-textinfo.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="midi-sequences">MIDI sequences<a class="headerlink" href="#midi-sequences" title="Permanent link">&para;</a></h2>
+<h3 id="the-eventmidi-seq-box">The <code>EventMidi-seq</code> box<a class="headerlink" href="#the-eventmidi-seq-box" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="eventmidi-seq" src="../../../figures/concepts/midi/eventmidi-seq.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>The <code>EventMidi-seq</code> object represents a sequence of MIDI events. Its slots are lists of the corresponding <code>MidiEvent</code> slots (types, dates, tracks, ports, channels, fields).</p>
+<p>It can store all types of <code>MidiEvent</code>s (notes, controllers, etc..) and in this way can be compared to a <code>MidiFile</code> object. The main difference is that <code>EventMidi-seq</code> is not written on your hard disk as a file, so it can be manipulated more easily.</p>
+<p>An <code>EventMidi-seq</code> can be constructed by setting its input slots or by connecting its self input with a list of <code>MidiEvent</code>s. So, as we have already seen regarding all MIDI and musical objects that can be converted into a list of <code>MidiEvent</code>s (using <code>get-midievents</code> method), all these objects can also be directly converted using an <code>EventMidi-seq</code> or a list of objects.</p>
+<p>The <code>MidiEvent</code>s can be extracted and filtered from <code>EventMidi-seq</code> with the <code>get-midievents</code> method. The method <code>get-midi-notes</code> (see <a href="#midfiles"><code>MidiFile</code> section</a>) can also be applyed to <code>EventMidi-seq</code>.</p>
+<p><code>EventMidi-seq</code> will be usefull for temporary storage of filtered or processed MIDI data.</p>
+<p>It can also be played in maquettes, or by using the "P" key in a patch.</p>
+<p>The following example is extracted from midi sequences tutorial patch :</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="sequences-ex" src="../../../figures/concepts/midi/sequences-ex.png" /></td>
+</tr>
+<tr>
+<td>In this example, <code>MidiEvent</code>s are extracted from a <code>MidiFile</code>, and then filtered to separate channels in order to aplly different process. The resulting sequences are put in a new <code>EventMidi-seq</code> with a setting-ctrl object to add the initial settings events to the sequence.</td>
+</tr>
+</tbody>
+</table>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Using the function <code>create-midiseq</code> converts a list or an object into an <code>EventMidi-seq</code>. The second (optionnal) input is for setting a name to the newly created sequence. This name will appear in the <code>EventMidi-seq</code>'s miniview.</p>
+</div>
+<p>Events are automatically time-sorted in each converted <code>EventMidi-seq</code>. However, manually created sequences can be sorted using the <code>temporal-sort</code> method.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="temporalsort" src="../../../figures/concepts/midi/temporalsort.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="using-midi-sequences-for-musical-objects-operations">Using Midi sequences for musical objects operations<a class="headerlink" href="#using-midi-sequences-for-musical-objects-operations" title="Permanent link">&para;</a></h3>
+<p>All OpenMusic musical objects can be converted into MIDI sequences. Note informations (and tempo, measure markers for voice and poly objects) are converted into MIDI events.</p>
+<p>This conversion allows special treatments (filters with <code>get-midievents</code> method, ...) and operations on <code>MidiEvent</code>s.</p>
+<p>The function separate-channels processes all Events of the <code>EventMidi-seq</code> and put each channel on a diferent track.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="separatechannels" src="../../../figures/concepts/midi/separatechannels.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>In MIDI sequence to Multi-seq, or Poly conversions, a voice is created for each MIDI track. In the following example, we separate notes of different channels in chord-seq into different tracks via <code>MidiEvent</code>s processing :</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="separatechannels-ex" src="../../../figures/concepts/midi/separatechannels-ex.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="midi-continuous-controllers">MIDI Continuous Controllers<a class="headerlink" href="#midi-continuous-controllers" title="Permanent link">&para;</a></h2>
+<h3 id="the-midicontrol-box">The <code>MidiControl</code> box<a class="headerlink" href="#the-midicontrol-box" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="midicontrol" src="../../../figures/concepts/midi/midicontrol.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><code>MidiControl</code> is a special case of Midi Sequence representing a single MIDI continuous controller evolution. Such controller can be <code>Pitchbend</code>, or any kind of Control Change. It contains a single event type, a single channel, port and track, and a list of dates and values. In this way it's like a kind of BPF object set to control a MIDI parameter. In reality, channels, ports and tracks can be lists of numbers. In this case the same continuous controller (dates/values) applies to all the channels/ports/tracks of the lists. Dates/values BPF can be edited with the BPF <code>MidiControl</code> editor :</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="bpfeditor" src="../../../figures/concepts/midi/bpfeditor.png" /></td>
+</tr>
+<tr>
+<td><code>MidiControl</code> editor</td>
+</tr>
+</tbody>
+</table>
+<p>Like all other MIDI objects, it can be converted (and filtered) in a list of <code>MidiEvent</code> (<code>get-midievents</code> method), and in <code>EventMidi-seq</code>.</p>
+<p>The <code>MidiControl</code> can be played by pressing "P" key when the box is selected. It can also be put in a maquette. There it can be streched to fit the desired duration.</p>
+<p>The following example shows a Channel <code>Volume</code> controller in a maquette :</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="maqcontrol" src="../../../figures/concepts/midi/maqcontrol.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>More examples of <code>MidiControl</code> application in a continuous controller tutrorial</p>
+<h3 id="continuous-controllers-values">Continuous controllers values<a class="headerlink" href="#continuous-controllers-values" title="Permanent link">&para;</a></h3>
+<p>A List of controllers is available as an input menu for the first input (controller type) of the <code>MidiControl</code> box.</p>
+<p>Most of the controllers are classical ControlChange controllers. For this type of controllers values must be given in 0 - 127 range (7 bits). (For On/Off switch controllers, value 64 means "off", and value &gt;= 64 means "on").</p>
+<p>Some of them (controllers 0 to 31) have a corresponding "Fine" controller (32 to 63). For these controllers values must be set in 0 - 16384 range (14 bits).</p>
+<p>The <code>Pitchbend</code> controller's value ranges from -64 to 63, and -8192 to 8191 for "fine" <code>pitchbend</code> (also called <code>pitchwheel</code>).</p>
+<h3 id="creating-midicontrols">Creating <code>MidiControl</code>s<a class="headerlink" href="#creating-midicontrols" title="Permanent link">&para;</a></h3>
+<p>A <code>MidiControl</code> object can be created using its input slots, but also by diferent ways :</p>
+<ul>
+<li>Using its BPF editor</li>
+<li>Extracting a Midi continuous controller from another Midi object</li>
+</ul>
+<p>A <code>MidiControl</code> object can be extracted from Midifile or <code>EventMidi-seq</code> using the <code>get-continuous-ctrl</code> method.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="getcontrol" src="../../../figures/concepts/midi/getcontrol.png" /></td>
+</tr>
+<tr>
+<td>Channel <code>Volume</code> controller extracted from a <code>MidiFile</code></td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Resampling an other Midi Controller</li>
+</ul>
+<p>The <code>MidiControl</code> BPF (dates/values) can be <code>resample</code>d using <code>resample</code> method. This function creates a new control BPF with a regular given sample rate.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="resample" src="../../../figures/concepts/midi/resample.png" /></td>
+</tr>
+<tr>
+<td>In this example, the initial controller is <code>resample</code>d with a 1000ms sample rate.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="tempo-and-measures">Tempo and Measures<a class="headerlink" href="#tempo-and-measures" title="Permanent link">&para;</a></h2>
+<h3 id="the-tempo-map-box">The <code>Tempo-Map</code> box<a class="headerlink" href="#the-tempo-map-box" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="tempomap" src="../../../figures/concepts/midi/tempomap.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>The <code>Tempo-Map</code> object allows separation of tempo and metric information for works on quantification and analysis.</p>
+<p>It contains a list of tempo changes (date , tempo), and a list of measure markers (date, MIDI time signature).</p>
+<p><code>Tempo-Map</code> can be extracted from any type of musical or MIDI containers (provided it contains tempo or metric information : <code>MidiFile</code>, <code>EventMidi-seq</code>, Voice, Poly, Measure) using <code>get-tempomap</code> method.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="gettempomap" src="../../../figures/concepts/midi/gettempomap.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><code>Tempo-Map</code> can be processed like other MIDI objects (conversions, <code>get-midievents</code>,...).</p>
+<h3 id="improving-quantification">Improving quantification<a class="headerlink" href="#improving-quantification" title="Permanent link">&para;</a></h3>
+<p>With <code>Tempo-Map</code>, Chord-seq to Voice conversion can be improved with <code>cseq+tempo-&gt;voice</code> method. The tempo and measure informations will be used to quantify chords.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="cs+tempo" src="../../../figures/concepts/midi/cs%2Btempo.png" /></td>
+</tr>
+<tr>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>In this example, notes and tempo map are extracted from a midiFile (could be from a voice, for example). Notes are processed as chord-seq and then re-written in a voice using the initial tempo and metric informations.</p>
+<p><code>Tempo-Map</code> is also internally used to convert <code>MidiFile</code> to voice or poly considering tempo and measure when they're included in the <code>MidiFile</code>.</p>
+<p>Saving objects as <code>MidiFile</code> will also save tempo information and measure markers as <code>MidiEvent</code>s in the created <code>MidiFile</code>.</p>
+<p>However, tempo information is used with some limits :</p>
+<ul>
+<li>
+<p>a Midi file cannot contain different tempo maps for each track :</p>
+<p>if a poly with different tempo is saved, all tracks are set to tempo 60.</p>
+</li>
+<li>
+<p>Voices and polys don't (yet) accept tempo changes.</p>
+<p>If a <code>MidiFile</code> with variable tempo is converted to voice, only first tempo will be taken in account.</p>
+</li>
+</ul>
+<h2 id="midishare-midi-events-table">MidiShare MIDI events table<a class="headerlink" href="#midishare-midi-events-table" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Event Number</th>
+<th>Event Name</th>
+<th>Event fields with value ranges</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Note</td>
+<td>-  - <strong>Pitch</strong>, note number (0 -127) - <strong>Vel</strong>, velocity (0 -127) - <strong>Dur</strong> duration (0 - 215-1)</td>
+<td>A note with pitch, velocity and duration.<em>When a Note event is sent to external Midi devices, actually a NoteOn message is first sent followed, after a delay specified by the duration, by a NoteOn with a velocity of 0 to end the note</em></td>
+</tr>
+<tr>
+<td>1</td>
+<td>KeyOn</td>
+<td>-  - <strong>Pitch</strong>, note number (0 -127) - <strong>Vel</strong>, a note velocity (0 - 127)</td>
+<td>Note On message with pitch and velocity.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>KeyOff</td>
+<td>-  - <strong>Pitch</strong>, note number (0 -127) - <strong>Vel</strong>, a note velocity (0 - 127)</td>
+<td>Note Off message with pitch and velocity</td>
+</tr>
+<tr>
+<td>3</td>
+<td>KeyPress</td>
+<td>-  - <strong>Pitch</strong>, note number (0 -127) - <strong>Press</strong>, key pressure (0 - 127)</td>
+<td>Polyphonic Key Pressure message with pitch and pressure</td>
+</tr>
+<tr>
+<td>4</td>
+<td>CtrlChange</td>
+<td>-  - <strong>control number</strong> (0 -127) - <strong>control value</strong> (0 -127)</td>
+<td>Control Change message with controller and value</td>
+</tr>
+<tr>
+<td>5</td>
+<td>ProgChange</td>
+<td>- <strong>program number</strong> (0 -127)</td>
+<td>Program Change message with a program number. <em>(used to set the instrument for a MIDI channel).</em></td>
+</tr>
+<tr>
+<td>6</td>
+<td>ChanPress</td>
+<td>- <strong>channel pressure</strong> (0 -127)</td>
+<td>A Channel pressure message with pressure value</td>
+</tr>
+<tr>
+<td>7</td>
+<td>PitchWheel PitchBend</td>
+<td>-  - <strong>LS 7-Bits of 14-bits pitch swing</strong>, (0 -127) - <strong>MS 7-Bits of 14-bits pitch swing,</strong> (0 -127)</td>
+<td>Pitch Bender message with a 14 bits resolution. <em>In OM, also accepts a single value in (-8192 to 8191) range</em></td>
+</tr>
+<tr>
+<td>8</td>
+<td>SongPos</td>
+<td>-  - <strong>LS 7-Bits of 14-bits location,</strong> (0 -127) - <strong>MS 7-Bits of 14-bits location,</strong>(0 -127)</td>
+<td>A Song Position Pointer message with a 14 bit location (unit : 6 Midi Clocks).</td>
+</tr>
+<tr>
+<td>9</td>
+<td>SongSel</td>
+<td>- <strong>song number</strong> (0 -127)</td>
+<td>Song Select message with a song number.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Clock</td>
+<td>-</td>
+<td>Real Time Clock message</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Start</td>
+<td>-</td>
+<td>Real Time Start message</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Continue</td>
+<td>-</td>
+<td>Real Time Continue message</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Stop</td>
+<td>-</td>
+<td>Real Time Stop message</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Tune</td>
+<td>-</td>
+<td>Tune message</td>
+</tr>
+<tr>
+<td>15</td>
+<td>ActiveSens</td>
+<td>-</td>
+<td>A Real Time ActiveSens message</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Reset</td>
+<td>-</td>
+<td>Real Time Reset message</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../maquettes/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Maquettes">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Maquettes
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../preferences/" class="md-footer__link md-footer__link--next" aria-label="Next: Preferences">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Preferences
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.highlight", "content.code.copy"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,3838 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://openmusic-project.github.io/documentation/OM-Tutorials/manual/getting-started/">
+      
+      
+        <link rel="prev" href="../introduction/">
+      
+      
+        <link rel="next" href="../quicktour/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Getting Started - IRCAM OpenMusic Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#getting-started" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../.." title="IRCAM OpenMusic Documentation" class="md-header__button md-logo" aria-label="IRCAM OpenMusic Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IRCAM OpenMusic Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Getting Started
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../OM-Documentation/OM-Documentation/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OpenMusic
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM Tutorials
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../OM-Libraries/Index/OM-Libraries/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM Libraries
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../OM-Libraries/OM-Chant/OM-Chant/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM-Chant
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../OMChroma-Documentation/OMChroma/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OMChroma
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../ML2-EN/ML2-Doc-EN/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Musique Lab 2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../OM-Documentation/glossary/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Glossary
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="IRCAM OpenMusic Documentation" class="md-nav__button md-logo" aria-label="IRCAM OpenMusic Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    IRCAM OpenMusic Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../OM-Documentation/OM-Documentation/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenMusic
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Tutorials
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OM Tutorials
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-01/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Using Musical Objects I
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-10/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Playing MIDI I
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-11/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Using Aleatoric Elements
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-14/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Flow Control I: Predicates
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-15/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Flow Control II: Loops
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-17/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Using Musical Objects II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-19/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Breakpoint Functions
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-22/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. OM Music objects Chord-seq and Voice
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-28/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Playing MIDI II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-30/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Using Musical Objects III
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-32/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. The Maquette
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-34/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Lambda Functions
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-36/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Flow Control III: More Loops!
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-38/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Flow Control IV: Recursive Functions
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-40/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. The Maquette II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-42/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16. Classes and Inheritance I
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../tutorial-44/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17. Classes and Inheritance II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_19" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3_19" id="__nav_3_19_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Manual (OM 4.6)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_19_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_19">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User Manual (OM 4.6)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../introduction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introduction
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started-install-om" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installing OM
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Installing OM">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-distribution-cd-rom" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The distribution CD-ROM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getting-started-install-midishare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installing Midishare®
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getting-started-starting-om" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Starting OM
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quicktour" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quick Tour
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Quick Tour">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-is-openmusic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is OpenMusic?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#object-oriented-programming-with-om" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Object-oriented programming with OM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-workspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Workspace
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Workspace">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-listener-window" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Listener Window
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-workspace-window" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Workspace Window
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Workspace Window">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Folders
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Folders">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-packages-folder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Packages Folder
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-globals-folder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Globals Folder
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#maquettes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Maquettes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patches" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patches
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creating-a-new-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating a new patch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-icons-to-a-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding icons to a patch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#passing-data-to-inputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Passing data to inputs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Passing data to inputs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#invoking-the-built-in-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Invoking the built-in documentation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#passing-data-to-inputs-continued" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Passing data to inputs, continued
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#evaluating-a-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evaluating a patch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#factory-icons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Factory icons
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Factory icons">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#classes-and-factories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classes and factories
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-a-factory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding a factory
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#editing-music-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Editing music objects
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#giving-input-to-factories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Giving input to factories
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#thats-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        That's it!
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../quicktour/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Quick Tour
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../concepts/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Concepts
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../editors/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Editors
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../reference/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Function Reference
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../reference/classes/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Class Reference
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../OM-Libraries/Index/OM-Libraries/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Libraries
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../OM-Libraries/OM-Chant/OM-Chant/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM-Chant
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../OMChroma-Documentation/OMChroma/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OMChroma
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../ML2-EN/ML2-Doc-EN/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Musique Lab 2
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../OM-Documentation/glossary/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#getting-started-install-om" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installing OM
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Installing OM">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-distribution-cd-rom" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The distribution CD-ROM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getting-started-install-midishare" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Installing Midishare®
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#getting-started-starting-om" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Starting OM
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#quicktour" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Quick Tour
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Quick Tour">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-is-openmusic" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What is OpenMusic?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#object-oriented-programming-with-om" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Object-oriented programming with OM
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-workspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Workspace
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Workspace">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-listener-window" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Listener Window
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-workspace-window" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Workspace Window
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The Workspace Window">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#folders" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Folders
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Folders">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-packages-folder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Packages Folder
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-globals-folder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The Globals Folder
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#maquettes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Maquettes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patches" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patches
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#creating-a-new-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating a new patch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-icons-to-a-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding icons to a patch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#passing-data-to-inputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Passing data to inputs
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Passing data to inputs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#invoking-the-built-in-documentation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Invoking the built-in documentation
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#passing-data-to-inputs-continued" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Passing data to inputs, continued
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#evaluating-a-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evaluating a patch
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#factory-icons" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Factory icons
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Factory icons">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#classes-and-factories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Classes and factories
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-a-factory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding a factory
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#editing-music-objects" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Editing music objects
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#giving-input-to-factories" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Giving input to factories
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#thats-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        That's it!
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="getting-started">Getting Started<a class="headerlink" href="#getting-started" title="Permanent link">&para;</a></h1>
+<h2 id="getting-started-install-om">Installing OM<a class="headerlink" href="#getting-started-install-om" title="Permanent link">&para;</a></h2>
+<h3 id="the-distribution-cd-rom">The distribution CD-ROM<a class="headerlink" href="#the-distribution-cd-rom" title="Permanent link">&para;</a></h3>
+<p>OpenMusic is distributed bi-annually on CD-ROM by the IRCAM. By the time you read this, OpenMusic will exist in incarnations for Mac OS 9, Mac OS X, and Linux. How you install depends on which configuration you are running the software on, and will probably evolve quickly over time. For this reason, we've not included installation instructions in this manual. For the latest information, please visit the OpenMusic website at <a href="http://www.ircam.fr/equipes/repmus/OpenMusic/">http://www.ircam.fr/equipes/repmus/OpenMusic/</a>.</p>
+<p>The system requirements if you are using a Macintosh are as follows:</p>
+<ul>
+<li>Power Macintosh G3, G4 or G5</li>
+<li>System software 9.x or 10.x</li>
+<li>In System 9, 15 MB of RAM assigned to OpenMusic itself. (RAM is allocated automatically in system X) 64MB of installed RAM is recommended as the minimum for your machine.</li>
+<li>A CD-ROM drive.</li>
+<li>You will need to use Midishare (see below) if you want to connect OpenMusic to external MIDI instruments.</li>
+</ul>
+<h3 id="getting-started-install-midishare">Installing Midishare®<a class="headerlink" href="#getting-started-install-midishare" title="Permanent link">&para;</a></h3>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>As of this printing, the Midishare® software that OM uses to communicate with <a href="../../glossary/#gloss-midi">MIDI</a> devices is also between versions. There are both OS 9 and OS 10 versions. Both included on the distribution CD-ROM. You should install whichever version is apprpriate for your computer following the instructions included with the software.</p>
+<p>Midishare can control most kinds of MIDI equipment through a selection of <a href="../../glossary/#gloss-driver">driver</a> software. Drivers are included for Apple's built-in QuickTime synthesizer and MIDI equipment connected to your computer and managed by Opcode's OMS software. Once the software is correctly installed and the appropriate drivers are in the appropriate places, (again, see the Midishare documentation) Midishare operates identically as far as configuration is concerned. Install Midishare before continuing.</p>
+</div>
+<p>Midishare provides 256 possible communication ports for making connections between components. We will set OM to send and recieve on port 0, the first one. Go to the preferences (<strong>File</strong> → <strong>Preferences</strong>) panel and click the Midishare icon (featuring the little keyboard in the lower half of the icon:)</p>
+<p><img alt="midishare1" src="../../figures/getting-started/midishare1.png" /></p>
+<p>Click in each box and set the input and output ports to zero. Then click the Midishare icon in the center of the panel to open the Midishare Drivers Manager. The following window opens:</p>
+<p><img alt="midishare2" src="../../figures/getting-started/midishare2.png" /></p>
+<p>What is listed in the columns on the left and right may vary depending on what's installed on your system. If you have installed the QuickTime driver, you will see 'QuickTime GM Synth' among the output slots. If you've installed the OMS driver you'll see 'IAC Bus #1' or something like it in both the input and the output slots. If you haven't you should install the QuickTime driver as it will allow you to play objects through your computer's built-in hardware instead of depending on your MIDI rig.</p>
+<p>Each of the boxes in the middle represents a port. In order to assign a driver to a port, one must select the driver and then choose a port (or vice-versa). Click once on the 'QuickTime GM Synth' on the right. Click the box in the upper left of the grid. It will turn red. That means it's been assigned:</p>
+<p><img alt="midishare3" src="../../figures/getting-started/midishare3.png" /></p>
+<p>To test this, close the Driver Manager and reopen it from the Preferences:</p>
+<p><img alt="midishare4" src="../../figures/getting-started/midishare4.png" /></p>
+<p>You'll notice that port zero is now outlined in blue, which indicates it's been assigned. To check what ports a particular driver has been assigned to, click its name in the Input or Output columns. The ports to which it has been assigned will turn green. Try it with QuickTime GM Synth:</p>
+<p><img alt="midishare5" src="../../figures/getting-started/midishare5.png" /></p>
+<p>Moving the mouse cursor over the green-lit port will reveal its number on the bottom of the panel below the grid:</p>
+<p><img alt="midishare6" src="../../figures/getting-started/midishare6.png" /></p>
+<p>That's it! Close the panel and return to the Preferences. If you use a setup where more than one port is used, remember that OM musical objects have their own Input/Output port designations which override the default assignment and which you will have to set if you don't want the data to go out over the default port:</p>
+<p><img alt="midishare7" src="../../figures/getting-started/midishare7.png" /></p>
+<h3 id="getting-started-starting-om">Starting OM<a class="headerlink" href="#getting-started-starting-om" title="Permanent link">&para;</a></h3>
+<p>In both system 9 and 10, OpenMusic resides in a folder called <code>OM 4.x</code> somewhere on your hard drive (depending on where you put it at installation time). In that folder are a collection of other folders with names like <code>BuildImage</code>, <code>chroma</code>, <code>code</code>, etc.</p>
+<p><img alt="startingom" src="../../figures/getting-started/startingom.png" /></p>
+<p>We're interested in the folder called <code>Image</code>, which contains the OpenMusic application program, somewhat unintuitively titled <code>OM.image</code>. Double click this file to start OpenMusic.</p>
+<p>After the title screen, you'll be asked to choose a Workspace:</p>
+<p><img alt="workspaces" src="../../figures/getting-started/workspaces.png" /></p>
+<p>The Workspace is the top level of the OM environment. Everything you do happens in the workspace. Multiple workspaces can be maintained so that several users can use the same computer. If you go back to the OpenMusic folder where you located the <code>Image</code> folder, you'll notice a folder called <code>Workspaces</code>. Each subfolder within this one is a Workspace you can choose to work in at the menu above.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>While the folders in the <code>Workspaces</code> folder represent your Workspaces, they are managed by OM and the contents should not be modified directly. The one exception is in the event of a total OM apocalypse, where your Workspace becomes unusable, in which case you can reconstitute a completely virgin Workspace by deleting the entire contents of the <code>Workspaces</code> folder and restarting OM.</p>
+</div>
+<p>I recommend doing two things in this folder. Firstly, make a copy of the folder <code>OM Workspace</code> and call it "Empty" or "Blank" or something- just keep this copy around in case you want access to a pristine Workspace without reinstalling from the CD-ROM. Secondly, make a back-up copy of whatever Workspace you use. <kbd>Command</kbd>+<kbd>d</kbd> makes a duplicate of a folder and adds 'copy' to the end of the filename. At the end of each session, throw out your old copy and create a new one. This way if anything goes wrong during your session you can throw out your Workspace and make a new one from the back-up. This is important because unfortunately <strong>there is no Undo function in OpenMusic</strong>.</p>
+<h2 id="quicktour">Quick Tour<a class="headerlink" href="#quicktour" title="Permanent link">&para;</a></h2>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>Many terms used here are defined in the glossary to save space.</p>
+</div>
+<h3 id="what-is-openmusic">What is OpenMusic?<a class="headerlink" href="#what-is-openmusic" title="Permanent link">&para;</a></h3>
+<p>OpenMusic, or OM, is a visual programming environment for the <a href="../../glossary/#gloss-lisp">LISP</a> <a href="../../glossary/#gloss-programming-language">programming language</a>, fine-tuned for, but by no means restricted to, the processing of musical objects. It is the descendant of the venerable Patchwork software. Patchwork was also a musical programming language, but had no graphic interface- commands were entered and results obtained as text. OpenMusic adds a <a href="../../glossary/#gloss-gui">graphic interface</a> which makes it much easier to work with.</p>
+<p>OpenMusic is written in a programming language called LISP. LISP is simply a standard syntax for writing code; many different programs exist for writing and compiling LISP code. OpenMusic was written using <a href="../../glossary/#gloss-mcl">Digitool Macintosh Common Lisp</a>, and includes a graphic interface for programming in LISP as well as CLOS (the Common Lisp Object System). This makes OpenMusic a graphic interface for an object-oriented programming environment.</p>
+<h3 id="object-oriented-programming-with-om">Object-oriented programming with OM<a class="headerlink" href="#object-oriented-programming-with-om" title="Permanent link">&para;</a></h3>
+<p>All the elements you will manipulate in OM are represented by icons that you move around and interconnect graphically with a combination of keyboard and mouse commands. The types of musical objects you can manipulate include Musical Notation (both measured and non-measured), Audio (AIFF) files, and <a href="../../glossary/#gloss-midi">MIDI</a> files. Eventually, you will be able to create new objects to fill your particular needs.</p>
+<h3 id="the-workspace">The Workspace<a class="headerlink" href="#the-workspace" title="Permanent link">&para;</a></h3>
+<p>Everything you do in OM happens in the Workspace. Like the desktop on your Macintosh, the Workspace is the highest organizational level in OM. When you open OM, you will see two windows; the Listener and the Workspace.</p>
+<h4 id="the-listener-window">The Listener Window<a class="headerlink" href="#the-listener-window" title="Permanent link">&para;</a></h4>
+<p>When you run OM, you're actually using the Digitool Macintosh Common Lisp programming tool, as mentioned above. OM runs 'on top of' the Digitool Environment, if you will. The Listener is your direct connection to the Digitool Macintosh Common program.</p>
+<p><img alt="quicktour1" src="../../figures/getting-started/quicktour/quicktour1.png" /></p>
+<p>Click on the listener. You'll notice the menu at the top of the screen changes to include items like "Lisp" and "Tools." Return to the OMWorkspace window by clicking on it or selecting it from the Windows menu.</p>
+<p><img alt="quicktour2" src="../../figures/getting-started/quicktour/quicktour2.png" /></p>
+<p>...and you'll see the menu bar at the top of the screen change to include elements like "Presentation." This menu bar will always change depending on where you are in the Workspace. Digitool MCL prints its output to a window called the Listener. This output may be the result of a calculation, an acknowledgement that a task is finished, or an error message if you screw something up or tell MCL to do something it doesn't like, which might look like this:</p>
+<p><img alt="quicktour3" src="../../figures/getting-started/quicktour/quicktour3.png" /></p>
+<p>During your sessions you will undoubtedly encounter many such errors. When it encounters an error, MCL stops whatever it's doing and waits for you to tell it how to handle the error. When this happens, click the Listener and select <strong>Lisp</strong> → <strong>Abort</strong> or hit <kbd>Command</kbd>+<kbd>.</kbd> (<kbd>Command</kbd>+<kbd>period</kbd>) If you continue other tasks before you abort the error, they may not run correctly.</p>
+<p>Now let's look at the objects in the Workspace Window.</p>
+<h4 id="the-workspace-window">The Workspace Window<a class="headerlink" href="#the-workspace-window" title="Permanent link">&para;</a></h4>
+<p>The Workspace window looks like and behaves similarly to the Mac OS 9 Finder. You'll probably see a larger version of something like this:</p>
+<p><img alt="quicktour4" src="../../figures/getting-started/quicktour/quicktour4.png" /></p>
+<p>Objects in the Workspace can be dragged from one place to another. In fact, you program in OM by dragging objects to patch windows. There are three types of objects in the Workspace: folders, patches, and maquettes. Objects in OpenMusic are persistent, which means they stick around as long as you don't specifically delete them. The Workspace appears as you left it at the end of your last session. To delete an object, click on it and select <strong>Edit</strong> → <strong>Clear</strong>. By careful here; there's no Undo feature in OM.</p>
+<h5 id="folders">Folders<a class="headerlink" href="#folders" title="Permanent link">&para;</a></h5>
+<p>Folders function exactly as they do in the Mac Finder. Create them with <kbd>Command</kbd>+<kbd>n</kbd> or the menu item <strong>File</strong> → <strong>New</strong> → <strong>New Folder</strong> There are two special folders in the Workspace which cannot be deleted: Packages and globals.</p>
+<h6 id="the-packages-folder">The Packages Folder<a class="headerlink" href="#the-packages-folder" title="Permanent link">&para;</a></h6>
+<p>The packages folder contains all the 'stuff' OM is made of. A package is a set of objects. Double clicking the packages folder displays the available packages. You'll create your own packages later. Leave this alone for now.</p>
+<h6 id="the-globals-folder">The Globals Folder<a class="headerlink" href="#the-globals-folder" title="Permanent link">&para;</a></h6>
+<p>The globals folder stores variables (i.e. class instances) that you want to share among patches. Don't worry about this for now, either.</p>
+<h5 id="maquettes">Maquettes<a class="headerlink" href="#maquettes" title="Permanent link">&para;</a></h5>
+<p>Maquettes are a type of object which allows other objects to be connected in temporal relationships. They're not covered in the Quick Tour. See the <a href="../../">Tutorials section</a> instead.</p>
+<h5 id="patches">Patches<a class="headerlink" href="#patches" title="Permanent link">&para;</a></h5>
+<p>The <a href="../../glossary/#gloss-patch">patch</a> is the basic unit of programming in OM. Generally speaking, a patch can consist of three types of object linked up to create a flowchart representing a task. They are the basic building blocks of object-oriented programming, and they are represented by icons on the screen. These objects may also be called boxes or modules- the terms are synonymous. The first two types of object are <a href="../../glossary/#gloss-function">functions</a> and <a href="../../glossary/#gloss-factory">factories</a>. Functions are, as their name suggests, boxes which perform some kind of calculation on their input and output the result. Factories are boxes which produce a certain type of object representing some kind of data. Here are two (empty) factory icons and a few function icons:</p>
+<p><img alt="quicktour5" src="../../figures/getting-started/quicktour/quicktour5.png" /></p>
+<p>Each factory icon knows how to produce only one type of data structure. The blueprint for this data structure is called a <a href="../../glossary/#gloss-class">class</a>. The factory takes inputs and produces an object based on the model of a particular class. Classes in OM include notes, chords, audio files, numbers, and lists- anything we use as raw material.</p>
+<p>The third type of object is another patch- once you've written a patch, you can use it as a subpatch in other patches. This modular approach saves you lots of time and is one of the most powerful aspects of working with OM. Patches can even be put within themselves, creating what's called a <a href="../../glossary/#gloss-recursivity">recursive patch</a>.</p>
+<p>We're now ready to put together a very simple patch, in which we'll add 700 to 6000, and turn this number into a pitch using a <code>Note</code> factory.</p>
+<h3 id="creating-a-new-patch">Creating a new patch<a class="headerlink" href="#creating-a-new-patch" title="Permanent link">&para;</a></h3>
+<p>In the workspace window, choose <strong>File</strong> → <strong>New</strong> → <strong>New Patch</strong>.</p>
+<p><img alt="quicktour6" src="../../figures/getting-started/quicktour/quicktour6.png" /></p>
+<p>A new icon appears in the Workspace, possibly on top of an already-present icon, in which case you should just drag it to a clear part of the Workspace:</p>
+<p><img alt="quicktour7" src="../../figures/getting-started/quicktour/quicktour7.png" /></p>
+<p>Double-click the patch icon to open the patch window:</p>
+<p><img alt="quicktour8" src="../../figures/getting-started/quicktour/quicktour8.png" /></p>
+<p>The two buttons in the upper left are for adding inputs and outputs to the patch as a whole to permit linking it with other patches; don't worry about those for now.</p>
+<h3 id="adding-icons-to-a-patch">Adding icons to a patch<a class="headerlink" href="#adding-icons-to-a-patch" title="Permanent link">&para;</a></h3>
+<p>First, we'll add the function that will add the two numbers. From the pull-down menus, select <strong>Functions</strong> → <strong>Kernel</strong> → <strong>Arithmetic</strong> → <strong>om+</strong>. The cursor changes to indicate you are placing a function. Click somewhere in the patch window and you'll see the function icon:</p>
+<p><img alt="quicktour9" src="../../figures/getting-started/quicktour/quicktour9.png" /></p>
+<p>There are actually three ways to place an object in the patch window. The first is by menu selection, as you've just done. The second is to type the name of the function directly into the patch window. <kbd>Command</kbd>-click anywhere in the patch window and type the name of the function (in this case <a href="../../reference/functions/omplus/"><code>om+</code></a>) and hit enter. The function icon pops up. You can delete this second icon; we won't need it. The third way is to drag the icon of the function or factory you are placing from another patch window, or from the packages folder in the Workspace. The packages folder is explained in its own chapter.</p>
+<p>Check out the icon for <a href="../../reference/functions/omplus/"><code>om+</code></a>. You'll notice two blue points above the function- these are the inputs. Any blue dot above an icon is an input. Obviously enough, the blue dot below the function is the output. Most functions have one, but a few have more than one.</p>
+<p>Now we need to tell <a href="../../reference/functions/omplus/"><code>om+</code></a> what to add. <kbd>Command</kbd>-click somewhere above the function in the patch window. Instead of typing a function name, type the number 700 and hit <kbd>enter</kbd>.</p>
+<div class="admonition important">
+<p class="admonition-title">Return Vs. Enter</p>
+<p>Remember that values are confirmed in OM with the <kbd>enter</kbd> key, not the <kbd>return</kbd> key. Use <kbd>return</kbd> only if you want a carriage return, in a comment box, for example.</p>
+</div>
+<p>If you had typed text, OM would have looked for a function or class corresponding to the name. Since you typed a number, a box representing the number pops up. If you messed that up you can double-click the box and adjust the quantity.</p>
+<p><img alt="quicktour10" src="../../figures/getting-started/quicktour/quicktour10.png" /></p>
+<h3 id="passing-data-to-inputs">Passing data to inputs<a class="headerlink" href="#passing-data-to-inputs" title="Permanent link">&para;</a></h3>
+<p>You'll notice the 700 box only has an output. That's because all it will do is output whatever quantity it is set to. Click the output and drag a connection to the first input of the <a href="../../reference/functions/omplus/"><code>om+</code></a> icon. When you do, a bubble pops up with a bit of info about the input. When you release the mouse button, a connection is established:</p>
+<p><img alt="quicktour11" src="../../figures/getting-started/quicktour/quicktour11.png" /></p>
+<h4 id="invoking-the-built-in-documentation">Invoking the built-in documentation<a class="headerlink" href="#invoking-the-built-in-documentation" title="Permanent link">&para;</a></h4>
+<p>While we're here, you should know that OpenMusic has some on-line help. You can access the documentation for a particular object by selecting it with the mouse and hitting 'd'. Try it now with the <a href="../../reference/functions/omplus/"><code>om+</code></a> icon. This pops up:</p>
+<p><img alt="quicktour12" src="../../figures/getting-started/quicktour/quicktour12.png" /></p>
+<p>You see the function name, the names of the two inputs in italics just after it, the type of object, and some information about what it does.</p>
+<div class="admonition note">
+<p class="admonition-title">The built-in documentation</p>
+<p>This built-in help can be a bit dicey. Eventually, it will be brought up to date in the same way as this manual. For now, it's a little like playing the lottery. You may get just the names of the inputs. You may get the information you need. You may get the information you need but in French or another language. Or you may get nothing at all. Always check this manual if you don't find what you want.</p>
+</div>
+<p>Remember the little help bubble that popped when you were connecting the 700 to <a href="../../reference/functions/omplus/"><code>om+</code></a>? You can get that help bubble to pop up at any time by holding <kbd>command</kbd> and holding the mouse button down on any object, any input, or any output.</p>
+<p>When you start connecting boxes in OpenMusic you often need to know the types of input a module can receive. <kbd>Command</kbd>-click on an input will issue a balloon-style help. The bubble that pops up will tell you about the input or output or the function itself:</p>
+<p><img alt="quicktour13" src="../../figures/getting-started/quicktour/quicktour13.png" /> <img alt="quicktour14" src="../../figures/getting-started/quicktour/quicktour14.png" /> <img alt="quicktour15" src="../../figures/getting-started/quicktour/quicktour15.png" /></p>
+<h3 id="passing-data-to-inputs-continued">Passing data to inputs, continued<a class="headerlink" href="#passing-data-to-inputs-continued" title="Permanent link">&para;</a></h3>
+<p>Move the mouse over the right-hand (unconnected) input. You'll see the number 0. This 0 represents the default setting of that input. When nothing is connected to an input, you can see the default setting by moving the mouse over it.</p>
+<p>You can save time by creating the data and the connection at the same time by <kbd>shift</kbd>-clicking on an input. Keeping the mouse over the right-hand input, <kbd>shift</kbd>-click it. A box comes up with the default value in it, connected to the input and ready for you to edit the value:</p>
+<p><img alt="quicktour16" src="../../figures/getting-started/quicktour/quicktour16.png" /></p>
+<p>Type 6000 in and hit <kbd>enter</kbd>.</p>
+<p>You'll notice that the box does not automatically adjust to display the full value (though it does contain it.) The size of any object can be adjusted by moving the mouse pointer over the lower-right corner of the box. The mouse cursor changes to two small arrows. You can then drag the box out to the right size. Change the box so that you can see the entire number 6000.</p>
+<p><img alt="quicktour17" src="../../figures/getting-started/quicktour/quicktour17.png" /></p>
+<h3 id="evaluating-a-patch">Evaluating a patch<a class="headerlink" href="#evaluating-a-patch" title="Permanent link">&para;</a></h3>
+<p><img alt="quicktour18" src="../../figures/getting-started/quicktour/quicktour18.png" /></p>
+<p>Now you are ready to evaluate this little patch. Option-click the output. (The blue point below the icon.) The result will appear in the listener window:</p>
+<p><img alt="quicktour19" src="../../figures/getting-started/quicktour/quicktour19.png" /></p>
+<p>You may also just click the <a href="../../reference/functions/omplus/"><code>om+</code></a> icon and hit <kbd>v</kbd> which has the same effect for functions with one output. (For functions with two outputs, <kbd>v</kbd> always returns the leftmost one. You'll need to option-click for the others)</p>
+<div class="admonition important">
+<p class="admonition-title">Don't leave errors unfixed!</p>
+<p>Occasionally you will encounter errors while programming your patches. It is very important to fix the part of the patch that generated the error before quitting out of OM. This is important because when you open a patch OM reconstructs it from the save file. Reconstructing the patch can generate the same errors as evaluating the patch, and this can result in a patch which you simply can't open because it generates an error every time you try to open it.</p>
+<p>Therefore, resolve the errors BEFORE leaving OM. If you can't resolve the error, disconnect or delete the objects producing the error. If you don't you risk losing the contents of the patch.</p>
+</div>
+<h3 id="factory-icons">Factory icons<a class="headerlink" href="#factory-icons" title="Permanent link">&para;</a></h3>
+<h4 id="classes-and-factories">Classes and factories<a class="headerlink" href="#classes-and-factories" title="Permanent link">&para;</a></h4>
+<p>In our example we've added two numbers together using <a href="../../reference/functions/omplus/"><code>om+</code></a> we will convert this number into a pitch with the aid of a factory box. As mentioned earlier, a class is a model of a data structure. A factory produces a rubber-stamp of a class. We will add a factory icon for a single note, and pass the 6700 to it as measure of its pitch.</p>
+<h4 id="adding-a-factory">Adding a factory<a class="headerlink" href="#adding-a-factory" title="Permanent link">&para;</a></h4>
+<p>From the Classes menu, select <strong>Classes</strong> → <strong>Music</strong> → <strong>Score</strong> → <strong>Note</strong>. Again, the cursor changes. Place the <code>Note</code> somewhere below the <a href="../../reference/functions/omplus/"><code>om+</code></a> icon. As with functions, you could have typed the name "note" directly in by <kbd>option</kbd>-clicking, or dragged a <code>Note</code> factory icon from the packages folder. At any rate, you've just placed a note factory:</p>
+<p><img alt="quicktour20" src="../../figures/getting-started/quicktour/quicktour20.png" /></p>
+<p>You'll notice that the factory icon has as many outputs as inputs. This is always the case. <kbd>Command</kbd>-click each of the <code>Note</code> inputs in turn, starting from the left. The first, <code>self</code>, is common to all factory objects. <code>self</code> represents the object in its entirety. The other inputs have different names and depend on the factory in question. For the <code>Note</code> object they are: <code>midic</code>, <code>vel</code>, <code>dur</code>, and <code>chan</code>, and each of these inputs take some piece of data about the <code>Note</code>- its pitch (midic), volume (velocity), duration (in milliseconds) and MIDI channel. Other factories have many more inputs and outputs. These quantities are all returned separately by the corresponding outputs at the bottom of the function. The <code>self</code> output returns the entire <code>Note</code> object, which contains all of these values. You can verify this by holding the mouse over each input, which will display the default settings for the <code>Note</code>, then <kbd>option</kbd>-clicking the corresponding outputs, which will return these quantities.</p>
+<h3 id="editing-music-objects">Editing music objects<a class="headerlink" href="#editing-music-objects" title="Permanent link">&para;</a></h3>
+<p>Midicents, or <a href="../../glossary/#gloss-midic">midics</a>, are OM's way of representing pitch. 6000 is middle C and each semitone is equivalent to 100 midicents. (See the glossary.) Notice that the default value for the <code>midic</code> input is 6000. Double click the <code>Note</code> icon. An editor pops up:</p>
+<p><img alt="quicktour21" src="../../figures/getting-started/quicktour/quicktour21.png" /></p>
+<p>Our note is displayed here, along with a palette of tools. All music objects have graphic editors like this, in which you can edit the object with the mouse. For now, close the editor. Now click on the <code>Note</code> icon and hit <kbd>m</kbd>. This turns on a mini-view of the contents of the <code>Note</code>. Using <kbd>option</kbd> and the cursor ↑/↓ keys allows you to move the view so you can see what's in there:</p>
+<p><img alt="quicktour22" src="../../figures/getting-started/quicktour/quicktour22.png" /></p>
+<h3 id="giving-input-to-factories">Giving input to factories<a class="headerlink" href="#giving-input-to-factories" title="Permanent link">&para;</a></h3>
+<p>This miniview exists for all notation objects, too. Hit <kbd>p</kbd> to hear the <code>Note</code> (provided you've set up Midishare). Now, we want to change the pitch of the <code>Note</code>. We will do this by connecting the output of <a href="../../reference/functions/omplus/"><code>om+</code></a> (=6700) to the <code>midic</code> input of the <code>Note</code>. When we evaluate the <code>Note</code> factory, (hitting <kbd>v</kbd>) the new midic value of 6700 turns the <code>Note</code> into a G:</p>
+<p>You'll also notice that the second output of the <code>Note</code> object now returns 6700. Try setting the <code>dur</code> input to 3000 to change the length of the <code>Note</code>, remembering to evaluate it before listening in order that the changes be made.</p>
+<h3 id="thats-it">That's it!<a class="headerlink" href="#thats-it" title="Permanent link">&para;</a></h3>
+<p>That's the basic scheme of building patches in OM. Data is processed by functions and given to factory icons to build musical objects. The reverse is also common- taking data from a musical object, and analyzing it in some way with functions, maybe passing it back to a factory to display the results. From here you may jump to the <a href="../../">Tutorial section</a> or read up on the <a href="../concepts/">OM concepts</a> for in-depth info about the Workspace and its components.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../introduction/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Introduction">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Introduction
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../quicktour/" class="md-footer__link md-footer__link--next" aria-label="Next: Quick Tour">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Quick Tour
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.highlight", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,1997 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://openmusic-project.github.io/documentation/OM-Libraries/OM-Chant/05-Events/Events/">
+      
+      
+        <link rel="prev" href="../../04-Display/Display/">
+      
+      
+        <link rel="next" href="../../06-Continuous/Continuous/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Chant Events - IRCAM OpenMusic Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chant-events" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../.." title="IRCAM OpenMusic Documentation" class="md-header__button md-logo" aria-label="IRCAM OpenMusic Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IRCAM OpenMusic Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Chant Events
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../OM-Documentation/OM-Documentation/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OpenMusic
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../OM-Tutorials/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM Tutorials
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../Index/OM-Libraries/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM Libraries
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../OM-Chant/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM-Chant
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../OMChroma-Documentation/OMChroma/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OMChroma
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../ML2-EN/ML2-Doc-EN/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Musique Lab 2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../OM-Documentation/glossary/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Glossary
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../.." title="IRCAM OpenMusic Documentation" class="md-nav__button md-logo" aria-label="IRCAM OpenMusic Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    IRCAM OpenMusic Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../OM-Documentation/OM-Documentation/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenMusic
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../OM-Tutorials/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Tutorials
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../Index/OM-Libraries/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Libraries
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../../OM-Chant/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM-Chant
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OM-Chant
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OM-Chant/about/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-Install/Install/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-Intro/Intro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-Low/Low/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Low-level Control Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-Display/Display/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Displaying Results as a Sonogram
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chant Events
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chant Events
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#setting-the-chant-events-attributes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Setting the CHANT events attributes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Setting the CHANT events attributes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#matrix-events-ch-fof-ch-flt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Matrix events (CH-FOF, CH-FLT)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#simple-events-ch-f0-ch-noise" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Simple events (CH-F0, CH-NOISE)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#special-case-ch-snd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Special case: CH-SND
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#synthesis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Synthesis
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phrases-and-events-combinations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “Phrases” and events combinations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples-chant-synthesis-patches" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples – Chant synthesis patches
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Examples – Chant synthesis patches">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#patch-4-noise-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch #4: NOISE ==&gt; FILTER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch-5-sound-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch #5: SOUND ==&gt; FILTER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch-6-fof-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch #6: FOF ==&gt; FILTER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch-1-fof-noise-filter-vs-patch-9-fof-noise-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch #1: [FOF + NOISE] --&gt; FILTER vs. Patch #9: FOF + [NOISE --&gt; FILTER]
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../06-Continuous/Continuous/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Durations and Continuous Control
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../07-Modulation/Modulation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modulating Effects
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../08-Formants/Formants/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Formants and vocal simulation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../09-Spatialization/Spatialization/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spatialization and Multi-Channel Control
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../10-Time/Time/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Time and Structure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../11-Transitions/Transitions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Transitions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../12-Maquette/Maquette/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Chant Maquettes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../13-Add-Resources/Resources/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Additional resources
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../OMChroma-Documentation/OMChroma/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OMChroma
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../ML2-EN/ML2-Doc-EN/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Musique Lab 2
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../../OM-Documentation/glossary/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#setting-the-chant-events-attributes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Setting the CHANT events attributes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Setting the CHANT events attributes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#matrix-events-ch-fof-ch-flt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Matrix events (CH-FOF, CH-FLT)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#simple-events-ch-f0-ch-noise" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Simple events (CH-F0, CH-NOISE)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#special-case-ch-snd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Special case: CH-SND
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#synthesis" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Synthesis
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phrases-and-events-combinations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        “Phrases” and events combinations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples-chant-synthesis-patches" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples – Chant synthesis patches
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Examples – Chant synthesis patches">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#patch-4-noise-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch #4: NOISE ==&gt; FILTER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch-5-sound-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch #5: SOUND ==&gt; FILTER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch-6-fof-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch #6: FOF ==&gt; FILTER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#patch-1-fof-noise-filter-vs-patch-9-fof-noise-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch #1: [FOF + NOISE] --&gt; FILTER vs. Patch #9: FOF + [NOISE --&gt; FILTER]
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="chant-events">Chant Events<a class="headerlink" href="#chant-events" title="Permanent link">&para;</a></h1>
+<p><strong><a href="../../../glossary/#def-synthesis-event">Synthesis events</a></strong> are high-level control structures, defined in the form of parameter matrices <strong>[components x parameters]</strong>. Each synthesis event (or matrix) has a number of parameters (e.g. frequency, amplitude, bandwidth) defined for a number of “components” (typically, the different formants in a Chant synthesis process). The synthesis events have an “<strong>onset</strong>” (also called <strong>action time</strong>) and a duration allowing for their organisation in a larger-scale time structure. As a result, each event produces at least 2 SDIF frames in the final control sequence, corresponding to the state of a module at the event <strong>onset</strong> and at its end (<strong>onset</strong> + <strong>duration</strong>).</p>
+<p>Different types (or classes) of Chant events are defined to control the FOF module parameters (classes <strong>CH-FOF</strong> and <strong>CH-F0</strong>), the resonant filters (class <strong>CH-FLT</strong>) or the noise generators (<strong>CH-NOISE</strong>).</p>
+<div class="admonition note">
+<p class="admonition-title">Matrices and scalar controlers</p>
+<p><strong>CH-F0</strong> and <strong>CH-NOISE</strong> are not matrices but scalar controllers.</p>
+</div>
+<p>The generic function <strong>SYNTHESIZE</strong> performs the synthesis of the Chant events. Its main parameter is a list of events. From these events (and eventually following other <strong>keyword</strong> arguments) it does its best to format the SDIF control file with adequate initialization, and calls the synthesizer (via an internal can to CHANT-SYNTH).</p>
+<p>Here is a basic example with Chant patch #0 (FOFs only). In this example use 1 event of type <strong>CH-FOF</strong> (a set of 3 FOF generators) and 1 event of type <strong>CH-F0</strong> (the fundamental frequency controller of the FOFs).</p>
+<p><img alt="synth-1" src="../synth-1.png" /></p>
+<p>Note that the a<strong>ction-time</strong> and <strong>duration</strong> of the events must be set so that the F0 and FOF generators are both activated simultaneously, otherwise no sound will be produced by the synthesis patch. If the FOF event is not active all the time, for instance, the sound may be null before and after activation of the FOF modules.</p>
+<p><img alt="synth-time" src="../synth-time.png" /></p>
+<h2 id="setting-the-chant-events-attributes">Setting the CHANT events attributes<a class="headerlink" href="#setting-the-chant-events-attributes" title="Permanent link">&para;</a></h2>
+<p>All Chant event classes share the <strong>action-time</strong> and <strong>duration</strong> slots, which determine their temporal properties. In this section, we discuss the different means to set their other synthesis parameters.</p>
+<h3 id="matrix-events-ch-fof-ch-flt">Matrix events (CH-FOF, CH-FLT)<a class="headerlink" href="#matrix-events-ch-fof-ch-flt" title="Permanent link">&para;</a></h3>
+<p>Matrix events work on the model of the <strong>OMChroma</strong> synthesis events, based on the OM <strong>CLASS-ARRAY</strong> object. They are defined thanks to the general slot <strong>numcols</strong>, which determines the number of “components” (in the case of Chant events, the number of FOF generators – or formants – with CH-FOF, or the number of resonant filters with CH-FLT). Then, the other parameters are determined according to theinput data and following this number of components. The default value for <strong>numcols</strong> is 1.</p>
+<p><img alt="one-comp" src="../one-comp.png" /></p>
+<p>Use the “optional input” command [<strong>alt</strong> + <strong>→</strong>] to show the available parameters for CH-FOF or CH-FLT:</p>
+<p><img alt="event-params" src="../event-params.png" /></p>
+<p>You can add as many inputs as you like (in the limit of the available slots). The hidden inputs will be assigned default values.</p>
+<div class="admonition info">
+<p class="admonition-title">Parameters</p>
+<p>Use <kbd>d</kbd> to see the reference page of the objects an get for more information on the different parameters of the Chant event classes.</p>
+</div>
+<p><img alt="class-array" src="../class-array.png" /></p>
+<p>The CLASS-ARRAY provides different means to fill the contents of the matrix:</p>
+<ul>
+<li><strong>One single value</strong> (number) will be considered constant and repeated for all the components.</li>
+</ul>
+<p><strong>Ex. numcols = 5, :amp = 0.5 =&gt; amp = [0.5 0.5 0.5 0.5 0.5]</strong></p>
+<ul>
+<li><strong>A list of values</strong> will be applied to the successive components (and repeated circularly if needed).</li>
+</ul>
+<p><strong>Ex. numcols = 5, :bw = (40 60) =&gt; bw = [40 60 40 60 40]</strong></p>
+<ul>
+<li><strong>A BPF</strong> will be sampled and applied according to the number of components.</li>
+</ul>
+<p><strong>Ex. numcols = 5, :freq = /\ (0 1 0) =&gt; freq = [0 0.5 1 0.5 0]</strong></p>
+<ul>
+<li><strong>A function (or patch mode ‘lambda')</strong> will be called iteratively with the component indices.</li>
+</ul>
+<p><strong>Ex. numcols = 5; :amp = (lambda (evt i) (* i 0.1)) =&gt; amp = [0.1 0.2 0.3 0.4 0.5]</strong></p>
+<div class="admonition abstract">
+<p class="admonition-title">Continuous values</p>
+<p>Instead of numbers, each parameter of a Chant event's component can also be a <strong>curve</strong>, expressed with <strong>BPF</strong> objects in OM. In order to assign a (pseudo-) continuous evolution to one or several synthesis parameters during the event, just use a list(s) of BPFs instead of lists of numbers.</p>
+<p><img alt="continu" src="../continu.png" /></p>
+<div class="admonition info">
+<p class="admonition-title">See also</p>
+<ul>
+<li><a href="../../06-Continuous/Continuous/">Events Duration and "Continuous" Control</a></li>
+</ul>
+</div>
+</div>
+<div class="admonition abstract">
+<p class="admonition-title">Abstract</p>
+<p>Get more info on the CLASS-ARRAY in the OM User Manual : http://support.ircam.fr/docs/om/om6-manual/co/ClassArray.html</p>
+</div>
+<h3 id="simple-events-ch-f0-ch-noise">Simple events (CH-F0, CH-NOISE)<a class="headerlink" href="#simple-events-ch-f0-ch-noise" title="Permanent link">&para;</a></h3>
+<p>The events of type CH-F0 and CH-NOISE are not matrices: they only embed one parameter (resp. the frequency of excitation of the FOF generator, or the amplitude of the noise).</p>
+<p>They are therefore easy to set and manipulate, either with single (constant) values or with BPFs (for a pseudo-continuous evolution of the controlled parameter).</p>
+<p><img alt="noise-f0" src="../noise-f0.png" /></p>
+<h3 id="special-case-ch-snd">Special case: CH-SND<a class="headerlink" href="#special-case-ch-snd" title="Permanent link">&para;</a></h3>
+<p>CH-SND is a special event used in Chant patches 2, 3, 5, 7, 8 and 10 where a sound input is part of the synthesis process. As other events, CH-SND has an <strong>action-time</strong> and a <strong>duration</strong>. However, it has no other parameter than the path of the corresponding audio file.</p>
+<p><img alt="ch-snd" src="../ch-snd.png" /></p>
+<h2 id="synthesis">Synthesis<a class="headerlink" href="#synthesis" title="Permanent link">&para;</a></h2>
+<p>Use <strong>SYNTHESIZE</strong> to generate a sound out of a list of Chant event instances. The SYNTHESIZE generic function has a number of additional (<strong>keyword</strong>) inputs, of which some of them might be of a particular interest for Chant synthesis processes:</p>
+<ul>
+<li><strong>sr</strong>: sample rate.</li>
+<li><strong>duration</strong>: the total duration of the synthesis.</li>
+<li><strong>name</strong>: the name of the sound file to synthesize.</li>
+<li><strong>rescale</strong>: noralization of the output sound.</li>
+<li><strong>patch</strong>: the Chant patch to use for synthesis [0-10].</li>
+<li><strong>run</strong>: determines if the synthesizer is called or not.</li>
+</ul>
+<p>If these arguments are not specified, SYNTHESIZE will do its best to guess:</p>
+<ul>
+<li>Which Chant <strong>patch</strong> must be used (depending of the type of the events)</li>
+<li>The total <strong>duration</strong> (according to the onsets and durations of the events)</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">RUN ?</p>
+<p>If the <strong>run</strong> argument is NIL, SYNTEHSIZE will just create and return the SDIF control file. This option might be useful to inspect and debug the Chant processes using the control data.</p>
+</div>
+<h2 id="phrases-and-events-combinations">“Phrases” and events combinations<a class="headerlink" href="#phrases-and-events-combinations" title="Permanent link">&para;</a></h2>
+<p>The different classes of Chant events can be use to implement synthesis processes with one of the different Chant patches. Each event will determine the state and evolution of the parameters of a given module of the synthesis patch and for a given time interval. We can therefore use several events in order to generate time-structured “phrases” with the synthesizer.</p>
+<p>Remember that, by default, Chant interpolates between successive states determined by the control process, producing continuous transitions.</p>
+<div class="admonition warning">
+<p class="admonition-title">FOF and F0</p>
+<p>The FOF generators require <strong>CH-FOF</strong> <strong>and</strong> <strong>CH-F0</strong> controls: these two classes must <strong>always</strong> be used together.</p>
+</div>
+<p>In the following example (inspired from the tutorial patche "<strong>events</strong>"), we use two CH-FOF events (one at t=0, with duration=1s, the second one at t=3, duration = 1s as well) and one F0 event (t=0, duration = 4s).</p>
+<p><img alt="events" src="../events.png" /></p>
+<p>As visible in the OM Listener window, SYNTHESIZE automatically deduced that we were using the Chant patch #0 (FOF generators only) :</p>
+<p>OM &gt; CHANT PATCH: 0</p>
+<p>We used here two instances of the <strong>SYNTEHSIZE</strong> box: the first one synthesizes the sound and the second one, with the <strong>keyword</strong> argument “<strong>:run</strong>” set to NIL, just generates the SDIF control file. We can check by opening the <strong>SDIFFile</strong> editor that the two FOF “events” are visible in the SDIF frame sequence, and visualize the interpolation process between the frequencies of event 1 and 2.</p>
+<p><img alt="events-editor" src="../events-editor.png" /></p>
+<p>In this second example, we now add two F0 events. We can also check in the SDIF control file that the fundamental frequency in the control sequence follows our event-based construction.</p>
+<p><img alt="events-editor-f0" src="../events-editor-f0.png" /></p>
+<div class="admonition note">
+<p class="admonition-title">FOF and F0</p>
+<p>In this example we see an advantage of separating the control of the FOFs (formant values) and of the F0 (fundamental frequency): FOFs and F0 can have free variations and time structures independently from one another.</p>
+</div>
+<div class="admonition note">
+<p class="admonition-title">Overlaps</p>
+<p>In this example and the following, we minded never creating overlaps between events of the same type at setting the onsets and durations. Considering that every event produces one control value at its beginning and one value at its end in the SDIF frame sequence, and that the synthesizer interpolates between each two successive control values, an overlap of, say, the first two events in the previous example would produce the following effect:</p>
+<p><img alt="events-overlap" src="../events-overlap.png" /></p>
+<p><strong>[The sonogram of this sound is displayed in section “<a href="../../04-Display/Display/">Displaying Results as a Sonogram</a>”]</strong></p>
+</div>
+<p>The situation will get even more complex with advanced time structures or when continuous values are used in the synthesis events. It will be discussed and handled specifically in Section “Transitions”.</p>
+<div class="admonition info">
+<p class="admonition-title">See also</p>
+<ul>
+<li><a href="../../11-Transitions/Transitions/">Transitions</a></li>
+</ul>
+</div>
+<h2 id="examples-chant-synthesis-patches">Examples – Chant synthesis patches<a class="headerlink" href="#examples-chant-synthesis-patches" title="Permanent link">&para;</a></h2>
+<p>The previous examples were all using Chant patch #0 (FOF generator only). Here are some examples of other Chant synthesis processes using different possible Chant “patches”.</p>
+<div class="admonition abstract">
+<p class="admonition-title">Selecting the patch</p>
+<p>As far as possible SYNTHESIZE tries to guess which Chant patch to use and initialize depending on the input Chant events. However, the patch can also be set explicitly if needed, or in case the event information is not enough to precisely determine the synthesizer's configuration (e.g. patches #1 and #9, or #7 and #10, use the exact same types of modules, connected differently).</p>
+</div>
+<h3 id="patch-4-noise-filter">Patch #4: NOISE ==&gt; FILTER<a class="headerlink" href="#patch-4-noise-filter" title="Permanent link">&para;</a></h3>
+<p>Patch #4 filters a noise (possibly controlled in time using events or continuous variations) with one or several filter events (hence, the filter can also be controlled in a “phrase-based” fashion).</p>
+<p><img alt="noise-filter" src="../noise-filter.png" /></p>
+<p>The sonogram below shows the evolution of the noise amplitude, the “filter events” stable states and the transition created by the synthesizer.</p>
+<p><img alt="noise-filter-sonogram" src="../noise-filter-sonogram.png" /></p>
+<div class="admonition info">
+<p class="admonition-title">See also</p>
+<ul>
+<li><a href="../../04-Display/Display/">Displaying Results as a Sonogram</a></li>
+</ul>
+</div>
+<h3 id="patch-5-sound-filter">Patch #5: SOUND ==&gt; FILTER<a class="headerlink" href="#patch-5-sound-filter" title="Permanent link">&para;</a></h3>
+<p>Patch #5 permits the same kind of process as patch #4, but with an input sound file.</p>
+<p><img alt="snd-filter" src="../snd-filter.png" /></p>
+<div class="admonition note">
+<p class="admonition-title">Limitation on sound file players</p>
+<p>There can be only 1 sound file module (and 1 CH-SND event) running in a Chant synthesis process.</p>
+</div>
+<h3 id="patch-6-fof-filter">Patch #6: FOF ==&gt; FILTER<a class="headerlink" href="#patch-6-fof-filter" title="Permanent link">&para;</a></h3>
+<p>Patch #6 filters the output of the FOF with a resonant filter bank. Of course, filters and FOF events are not necessarily related.</p>
+<p><img alt="fof-filter" src="../fof-filter.png" /></p>
+<p>The <strong>SDIFFile</strong> editor shows the different evolution of FOF and filter parameters:</p>
+<p><img alt="fof-filter-editor1" src="../fof-filter-editor1.png" /></p>
+<p><img alt="fof-filter-editor2" src="../fof-filter-editor2.png" /></p>
+<h3 id="patch-1-fof-noise-filter-vs-patch-9-fof-noise-filter">Patch #1: [FOF + NOISE] --&gt; FILTER vs. Patch #9: FOF + [NOISE --&gt; FILTER]<a class="headerlink" href="#patch-1-fof-noise-filter-vs-patch-9-fof-noise-filter" title="Permanent link">&para;</a></h3>
+<p>Patch #1 and #9 use the same modules but connect them differently. Patch #9 is a “merge” of patches #0 and #4: the FOF synthesis is added to the filtered noise. In patch #1 however, the FOF is first merged to the noise, and then the result is filtered.</p>
+<p>In the example below are present FOF and F0 events, a Filter event, and a Noise event. The filter's amplitudes are set by a BPF describing an evolution from 0 to 1 on the whole 5 seconds of sound (see section “<a href="../../06-Continuous/Continuous/">Continuous control</a>”). If the synthesis process is run with patch #1, this filter applied to all source inputs (the FOF and the Noise). With patch 9 however, the FOF input is constant and the filter applies only to the Noise.</p>
+<p><img alt="patch-1-9" src="../patch-1-9.png" /></p>
+<div class="admonition note">
+<p class="admonition-title">Relative amplitudes</p>
+<p>Due to the differences in the paths and processing, the relative amplitudes of the FOFs, Noise and filters may need to be readjusted depending on the configurations. In the previous example, if a same order is acceptable with Patch #1 (noise amplitude = 1, FOFs = 0.8, etc.), with Patch 9 (where only the noise go through the filter) either the noise or filter amplitudes will need to be divided (in this case appx. by a factor 100).</p>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../../04-Display/Display/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Displaying Results as a Sonogram">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Displaying Results as a Sonogram
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../06-Continuous/Continuous/" class="md-footer__link md-footer__link--next" aria-label="Next: Durations and Continuous Control">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Durations and Continuous Control
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.highlight", "content.code.copy"], "search": "../../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,8408 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://openmusic-project.github.io/documentation/OM-Tutorials/reference/">
+      
+      
+        <link rel="prev" href="../manual/editors/textfile/">
+      
+      
+        <link rel="next" href="omloop/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>OM Function Reference - IRCAM OpenMusic Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#om-function-reference" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="IRCAM OpenMusic Documentation" class="md-header__button md-logo" aria-label="IRCAM OpenMusic Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IRCAM OpenMusic Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              OM Function Reference
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../OM-Documentation/OM-Documentation/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OpenMusic
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM Tutorials
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../OM-Libraries/Index/OM-Libraries/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM Libraries
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../OM-Libraries/OM-Chant/OM-Chant/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM-Chant
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../OMChroma-Documentation/OMChroma/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OMChroma
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../ML2-EN/ML2-Doc-EN/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Musique Lab 2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../OM-Documentation/glossary/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Glossary
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="IRCAM OpenMusic Documentation" class="md-nav__button md-logo" aria-label="IRCAM OpenMusic Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    IRCAM OpenMusic Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../OM-Documentation/OM-Documentation/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenMusic
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Tutorials
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OM Tutorials
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-01/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Using Musical Objects I
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-10/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Playing MIDI I
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-11/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Using Aleatoric Elements
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-14/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Flow Control I: Predicates
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-15/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Flow Control II: Loops
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-17/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Using Musical Objects II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-19/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Breakpoint Functions
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-22/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8. OM Music objects Chord-seq and Voice
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-28/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    9. Playing MIDI II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-30/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10. Using Musical Objects III
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-32/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    11. The Maquette
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-34/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    12. Lambda Functions
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-36/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    13. Flow Control III: More Loops!
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-38/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    14. Flow Control IV: Recursive Functions
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-40/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    15. The Maquette II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-42/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    16. Classes and Inheritance I
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../tutorial-44/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    17. Classes and Inheritance II
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../manual/introduction/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User Manual (OM 4.6)
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_20" checked>
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="./" class="md-nav__link md-nav__link--active">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Function Reference
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link md-nav__link--active" for="__nav_3_20" id="__nav_3_20_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_20_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3_20">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Function Reference
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="omloop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    omloop and Components
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/plus1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1+
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/minus1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1-
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/a-chord-in/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    a-chord-in
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/a-member-of/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    a-member-of
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/accumulator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    accumulator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/addbox2maquette/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    addbox2maquette
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/aftertouch/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    aftertouch
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/align-chords/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    align-chords
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/an-integer-between/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    an-integer-between
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/append/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    append
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/apply/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    apply
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/apply-cont/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    apply-cont
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/approx-m/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    approx-m
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/arithm-ser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    arithm-ser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/atomlisp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    atom
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/band-filter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    band-filter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/bpf-sample/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    bpf-sample
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/butlast/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    butlast
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/callnext-method/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    callnext-method
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/canon-n/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    canon-n
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/canons/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    canons
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/card/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    card
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/concat/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    concat
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/conditional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    conditional
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/cons/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    cons
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/cos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    cos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/counter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    counter (count)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/create-list/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    create-list
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/ctrlchg/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ctrlchg
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/decompo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    decompo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/denominator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    denominator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/dx-x/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    dx->x
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/equal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    equal
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/expand-lst/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    expand-lst
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/f-mc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    f->mc
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/factorize/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    factorize
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/famille/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    famille
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/fibo-ser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    fibo-ser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/finaldo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    finaldo (finally)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/finale-export/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    finale-export
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/finale-import/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    finale-import
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/first/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    first
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/first-n/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    first-n
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/flatlisp/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    flat
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/floor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    floor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/forloop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    forloop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/funcall/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    funcall
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/geometric-ser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    geometric-ser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/get-chords/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    get-chords
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/get-maquette/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    get-maquette
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/get-slot/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    get-slot
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/group-list/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    group-list
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/growing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    growing?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/included/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    included?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/infocanons/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    infocanons
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/interlock/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    interlock
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/interpolation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    interpolation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/last-elem/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    last-elem
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/last-n/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    last-n
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/length/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    length
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/linear-fun/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    linear-fun
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/list/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    list
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/list-explode/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    list-explode
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/list-filter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    list-filter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/list-max/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    list-max
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/list-min/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    list-min
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/list-modulo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    list-modulo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/list-of-chords-in/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    list-of-chords-in
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/list-of-int-between/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    list-of-integers-between
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/list-of-members-of/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    list-of-members-of
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/listing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    listing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/listloop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    listloop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/loopdo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    loopdo (eachTime)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/mapcan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    mapcan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/mapcar/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    mapcar
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/maquette2obj/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    maquette2obj
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/mask/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    mask
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/mat-trans/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    mat-trans
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/maxi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    maxi (max)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/mc-f/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    mc->f
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/merger/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    merger
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/mf-info/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    mf-info
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/midi-o/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    midi-o
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/minim/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    minim (min)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/mktree/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    mktree
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/nth/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nth
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/nth-random/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nth-random
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/nthcdr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    nthcdr
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/numerator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    numerator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/ommultiply/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om*
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omplus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om+
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omminus/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om-
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/om-abs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om-abs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/ometothen/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om-e
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/om-log/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om-log
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/om-max/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om-max
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/om-mean/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om-mean
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/om-min/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om-min
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/om-random/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om-random
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/om-round/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om-round
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/om-scale/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om-scale
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/om-scalesum/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om-scale/sum
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omdivide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om/
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omeucdivide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om//
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omnotequal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om/=
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omlessthan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om<
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omlessorequal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om<=
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omequal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om=
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omgreaterthan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om>
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omgreaterorequal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om>=
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/ompower/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    om^
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omand/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    omand
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omif/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    omif
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omloop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    omloop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    omor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/omquantify/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    omquantify
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/onlistloop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    onlistloop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/orbites/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    orbites
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/patterns/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    patterns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/permut-random/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    permut-random
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/permutations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    permutations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/pgmout/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    pgmout
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/pitchbend/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    pitchbend
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/pitchwheel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    pitchwheeel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/play/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    play
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/polykeypres/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    polykeypres
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/posn-match/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    posn-match
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/posn-order/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    posn-order
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/prime-ser/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    prime-ser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/prime/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    prime?
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/range-filter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    range-filter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/reduce-tree/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    reduce-tree
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/remove/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    remove
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/remove-dup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    remove-dup
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/removetemporalbox/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    removetemporalbox
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/repeat-n/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    repeat-n
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/rest/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    rest
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/reverse/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    reverse
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/rotate/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    rotate
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/samplefun/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    samplefun
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/save-as-etf/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    save-as-etf
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/save-as-midi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    save-as-midi
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/second/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    second
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/select/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    select
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/sequence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sequence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/sin/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sin
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/sort/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sort.
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/sqr/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sqr
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/sqrt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sqrt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/subs-posn/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    subs-posn
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/sum/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sum
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/sysex/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    sysex
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/table-filter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    table-filter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/tan/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    tan
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/temporalboxes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    temporalboxes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/Funcref.Intro/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    the exact name of the function
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/third/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    third
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/volume/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    volume
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/whileloop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    whileloop
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/x-dx/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    x->dx
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/x-append/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    x-append
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/x-diff/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    x-diff
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/x-intersect/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    x-intersect
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/x-union/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    x-union
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="functions/x-xor/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    x-xor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="classes/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Class Reference
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../OM-Libraries/Index/OM-Libraries/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Libraries
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../OM-Libraries/OM-Chant/OM-Chant/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM-Chant
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../OMChroma-Documentation/OMChroma/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OMChroma
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../ML2-EN/ML2-Doc-EN/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Musique Lab 2
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../OM-Documentation/glossary/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-exact-name-of-the-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        the exact name of the function
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="the exact name of the function">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#syntax" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Syntax
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#inputs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inputs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#output" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Output
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#description" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Description
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Examples">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#an-example-of-the-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        An example of the function
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#all-functions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        All functions
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="om-function-reference">OM Function Reference<a class="headerlink" href="#om-function-reference" title="Permanent link">&para;</a></h1>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>If you read nothing else in this section, see the <a href="#note-on-lists">note on how LISP numbers list elements</a>, after the list of data types below.</p>
+</div>
+<p>Below are entries describing the functions available in OM. This reference will be expanded in future versions to include all the functions available in the <strong>Functions</strong> menu. For the moment, the following groups of functions are documented:</p>
+<ul>
+<li>The function <code>omloop</code> contains several modules only available within the function. It is presented separately at the beginning of the reference, along with its components. After which,</li>
+<li>All the items of the <strong>kernel</strong> menu. Certain lisp functions not appearing in the menu are also documented</li>
+<li>All the items of the <strong>music</strong> menu.</li>
+<li>The functions of the backtrack module, available under <strong>Functions</strong> → <strong>constraints</strong> → <strong>backtrack</strong>.</li>
+</ul>
+<p>The function reference presents the standard lisp syntax of the function for the technically inclined, as well as a breakdown of the inputs and outputs of the function, one by one, and the data types they accept. See <a href="../glossary/#gloss-data-type">data types</a> for more information. A data type can be any <a href="../glossary/#gloss-class">class</a>. Here are some:</p>
+<p><strong>Some Common OM Data Types</strong></p>
+<ul>
+<li><code>integer</code> - Numbers without decimal points: -1, 4, 3139, 0</li>
+<li><code>rational</code> - A fraction; numbers represented in the form a/b where a and b are integers: 1/2, 44/5, -3/4</li>
+<li><code>float</code> - Numbers with decimal points: -1.0, 4.1234, 0.142, 6.666666</li>
+<li><code>number</code> - A blanket designation for all of the above values.</li>
+<li><code>t</code> - The truth value, <code>t</code> is returned by <a href="../glossary/#gloss-predicate">predicate functions</a> to indicate that a condition or conditions have been successfully fulfilled.</li>
+<li><code>nil</code> - indicates the empty set, the list with no elements. <code>nil</code> is also returned by predicates when their conditions are not fulfilled. <code>nil</code> is <em>not</em> equivalent to zero.</li>
+<li><code>lambda</code> functions - A function in lambda mode is indicated by the λ symbol in the upper-left corner of the function icon. To put a function in lambda mode, click on it, then hit <kbd>b</kbd>. An 'x' appears on the function icon. Click the 'x' twice to change it to λ. A lambda function outputs itself- that is, instead of passing the result of its calculation at its first output, it passes its own code. Passing a function another function in lambda mode allows it to run this function on other data passed to it. Putting a function in lambda mode allows it to be passed to the <code>sort.</code>, for example, as the function the results of which will be used to sort the data. <code>sort.</code> runs the lambda function, passing it the elements of the list one by one and comparing them. Lambda functions take their name from a <a href="http://wombat.doc.ic.ac.uk/foldoc/foldoc.cgi?lambda-calculus">theoretical branch of mathematics developed by Alonzo Church in the late 1930's.</a></li>
+<li><code>symbol</code> - an arithmetic symbol which can be passed to certain functions in lieu of a lambda function. Valid symbols include +,-,*,/.</li>
+<li><code>function name</code> - the name of a function which can be passed to certain other functions instead of that function in lambda mode. This will only work for functions in the kernel, not for patches.</li>
+<li><code>string</code> - Alphanumeric data, enclosed in quotes: "hello", "12ab", "Karim", "Beverly Hills 90210". It is important to note that when numbers as presented in string form: "123", they are considered to be strings of adjacent alphanumeric elements and <em>not</em> numbers on which calculations can be performed.</li>
+<li><code>list</code> - A list of items enclosed in parentheses (). The items can be of any type, and lists may be comprised of more than one type of item. Although a list can certainly include other lists, for clarity in this documentation, the type <code>list</code> refers exclusively to 'flat' lists, where none of the elements are themselves lists.</li>
+<li><code>tree</code> - A list in which at least one of the items is itself a list. May be a list of lists, a list of list of lists, etc... you get the idea. The term tree is used because it graphically indicates the branching nature of the lists. See <a href="../glossary/#gloss-tree">the glossary for more info</a>. In this documentation, the term <code>tree</code> is used to refer to a list which may, but does not necessarily have, other lists as an element(s).</li>
+<li><code>menu</code> - some OM function inputs have menus from which a particular mode can be selected. Clicking the input brings up the menu, and clicking a second time selects the option.</li>
+<li><code>keyword</code> - another type of special input where you select from a list of values. Instead of a pop-up menu, however, keywords are entered like other parameters. The actual data type accepted at the keyword input and what that input is used for is set <strong>by</strong> the keyword, which is entered directly at the input (by clicking the input). Keywords are always preceded by colons. Examples would be <code>:count</code>, <code>:start</code>. Once the keyword at an input has been set, the input <em>becomes</em> that input and will only accept certain data types, depending on the keyword. Keyword inputs are indicated by the designation <strong>&amp;key</strong>. Keyword inputs are always optional. However, they are not added with the traditional key combination <kbd>option</kbd>+<kbd>→</kbd>. Instead, with the function icon highlighted, type <kbd>k</kbd> to add an input and <kbd>K</kbd> to remove one. A list of acceptable keywords is usually available by <kbd>command</kbd>-clicking the input once it has been added. Keyword inputs are useful because you are not obliged to use them all, or to use them any given order. Other optional inputs require adding all inputs up to the desired one, which means you must also give values for these intervening inputs.</li>
+</ul>
+<p><a id="note-on-lists"></a></p>
+<div class="admonition note">
+<p class="admonition-title">A note about lists in LISP</p>
+<p>LISP numbers the elements of any list starting at 0, not 1 as humans do. This means the that what we call the first element is element 0 to a lisp program. Telling a LISP program to take elements 1 through 3 of a list (a b c d e) means that we will get (b c d). This is common to <strong>all</strong> LISP functions.</p>
+</div>
+<p>A sample reference page follows.</p>
+<h2 id="the-exact-name-of-the-function"><code>the exact name of the function</code><a class="headerlink" href="#the-exact-name-of-the-function" title="Permanent link">&para;</a></h2>
+<p><img alt="function" src="../figures/functions/function.png" /></p>
+<p><em>(the OM module containing the function)</em></p>
+<p><strong>A brief description of what the function does</strong></p>
+<h3 id="syntax">Syntax<a class="headerlink" href="#syntax" title="Permanent link">&para;</a></h3>
+<p><em>(the traditional lisp syntax summary)</em></p>
+<div class="highlight"><pre><span></span><code><span class="p">(</span><span class="nv">a</span><span class="w"> </span><span class="nv">sample</span><span class="w"> </span><span class="k">function</span><span class="w"> </span><span class="k">the</span><span class="w"> </span><span class="nb">first</span><span class="w"> </span><span class="nv">input</span><span class="w"> </span><span class="k">&amp;optional</span><span class="w"> </span><span class="nv">a</span><span class="w"> </span><span class="nb">second</span><span class="w"> </span><span class="nv">input</span><span class="w"> </span><span class="nv">a</span><span class="w"> </span><span class="nb">third</span><span class="w"> </span><span class="nv">input</span><span class="w"> </span><span class="k">&amp;rest</span><span class="w"> </span><span class="nv">a</span><span class="w"> </span><span class="nb">fourth</span><span class="w"> </span><span class="nv">input</span><span class="p">)</span>
+</code></pre></div>
+<p>the lisp syntax summary indicates at a glance the structure of the function. The function name is given followed by the names of the inputs, which sometimes have prefixes beginning with the &amp; character. In this case, our sample function has four inputs. The first input has no prefix; this signifies that the input is always present.</p>
+<p>The second input is preceded by <code>&amp;optional</code>. This means that the input is optional; an optional input is hidden when the function first appears in the workspace. Optional inputs are added by clicking the function icon once, then holding <kbd>option</kbd> and hitting the right arrow. This can be undone by holding <kbd>option</kbd> and hitting the left arrow.</p>
+<p>The third input does not have the &amp;optional designation. However, since it follows one that does, it too is optional. <strong>Inputs that follow an input with &amp;optional are also optional.</strong></p>
+<p>The fourth input has a different prefix, &amp;rest. This prefix means that the input is optional and repeatable- by repeating the <kbd>option</kbd>+<kbd>left-arrow</kbd> combination but you can add as many of that kind of input as you want.</p>
+<h3 id="inputs">Inputs<a class="headerlink" href="#inputs" title="Permanent link">&para;</a></h3>
+<p><em>(the inputs are discussed in detail here, one by one)</em></p>
+<table>
+<thead>
+<tr>
+<th>name</th>
+<th>data type(s)</th>
+<th>comments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>the name of the input, as listed in the syntax summary</code></td>
+<td><code>the data type(s) accepted at this input</code></td>
+<td>any relevant comments about this input, including whether it is optional, and the default value</td>
+</tr>
+</tbody>
+</table>
+<h3 id="output">Output<a class="headerlink" href="#output" title="Permanent link">&para;</a></h3>
+<p><em>(here, a similar discussion of the outputs of a function)</em></p>
+<table>
+<thead>
+<tr>
+<th>output</th>
+<th>data type(s)</th>
+<th>comments</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the number of the output (some functions don't have names for their outputs, in which case the outputs will be listed by number.</td>
+<td><code>the data type(s) returned by the function</code></td>
+<td>what the output is</td>
+</tr>
+</tbody>
+</table>
+<h3 id="description">Description<a class="headerlink" href="#description" title="Permanent link">&para;</a></h3>
+<p>Here you will find an in-depth description of the function.</p>
+<h3 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">&para;</a></h3>
+<h4 id="an-example-of-the-function">An example of the function<a class="headerlink" href="#an-example-of-the-function" title="Permanent link">&para;</a></h4>
+<p>Some function pages have an example section to demonstrate the function in action. It usually includes screenshots.</p>
+<h2 id="all-functions">All functions<a class="headerlink" href="#all-functions" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Module</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="functions/plus1/"><code>1+</code></a></td>
+<td>lisp module</td>
+<td>adds 1 to a number</td>
+</tr>
+<tr>
+<td><a href="functions/minus1/"><code>1-</code></a></td>
+<td>lisp module</td>
+<td>subtracts 1 from a number</td>
+</tr>
+<tr>
+<td><a href="functions/a-chord-in/"><code>a-chord-in</code></a></td>
+<td>backtrack module</td>
+<td>Defines a list of Screamer variables with constraints useful for building chords</td>
+</tr>
+<tr>
+<td><a href="functions/a-member-of/"><code>a-member-of</code></a></td>
+<td>backtrack module</td>
+<td>Defines a Screamer variable from a list of values</td>
+</tr>
+<tr>
+<td><a href="functions/accumulator/"><code>accumulator</code></a></td>
+<td>control module</td>
+<td>a general-purpose collector for the <code>omloop</code> function</td>
+</tr>
+<tr>
+<td><a href="functions/addbox2maquette/"><code>addbox2maquette</code></a></td>
+<td>maquette module</td>
+<td>places a <a href="../manual/concepts/maquettes/#temporalbox"><code>Temporalbox</code></a> inside a <code>Maquette</code></td>
+</tr>
+<tr>
+<td><a href="functions/aftertouch/"><code>aftertouch</code></a></td>
+<td>midi module</td>
+<td>sends a MIDI aftertouch message</td>
+</tr>
+<tr>
+<td><a href="functions/align-chords/"><code>align-chords</code></a></td>
+<td>score module</td>
+<td>combines chords falling within a certain threshold duration into a single element</td>
+</tr>
+<tr>
+<td><a href="functions/an-integer-between/"><code>an-integer-between</code></a></td>
+<td>backtrack module</td>
+<td>defines a Screamer variable within the specified interval</td>
+</tr>
+<tr>
+<td><a href="functions/append/"><code>append</code></a></td>
+<td>LISP function</td>
+<td>appends one list to another</td>
+</tr>
+<tr>
+<td><a href="functions/apply/"><code>apply</code></a></td>
+<td>LISP function</td>
+<td>returns the result of the evaluation of <code>function</code></td>
+</tr>
+<tr>
+<td><a href="functions/apply-cont/"><code>apply-cont</code></a></td>
+<td>backtrack module</td>
+<td>applies the given constraint (patch in lambda mode) to the variables</td>
+</tr>
+<tr>
+<td><a href="functions/approx-m/"><code>approx-m</code></a></td>
+<td>conversions module</td>
+<td>rounds off midics to fit whole-number divisions of the octave</td>
+</tr>
+<tr>
+<td><a href="functions/arithm-ser/"><code>arithm-ser</code></a></td>
+<td>series module</td>
+<td>generates an arithmetic series</td>
+</tr>
+<tr>
+<td><a href="functions/atomlisp/"><code>atom</code></a></td>
+<td>lisp module</td>
+<td>returns <code>t</code> if <code>data-object</code> is a single element (not a list)</td>
+</tr>
+<tr>
+<td><a href="functions/band-filter/"><code>band-filter</code></a></td>
+<td>lists module</td>
+<td>Filters elements of a tree based on their numerical (arithmetic) value</td>
+</tr>
+<tr>
+<td><a href="functions/bpf-sample/"><code>bpf-sample</code></a></td>
+<td>functions module</td>
+<td>samples a <a href="../manual/editors/bpf/#bpf"><code>BPF</code></a>'s values at defined intervals</td>
+</tr>
+<tr>
+<td><a href="functions/butlast/"><code>butlast</code></a></td>
+<td>lisp module</td>
+<td>returns a list without its last <code>n</code> elements</td>
+</tr>
+<tr>
+<td><a href="functions/callnext-method/"><code>callnext-method</code></a></td>
+<td>control module</td>
+<td>calls the next method in the function definition</td>
+</tr>
+<tr>
+<td><a href="functions/canon-n/"><code>canon-n</code></a></td>
+<td>Zn module</td>
+<td>Returns all the integers in a certain interval corresponding to the "good periods" of a Regular Complementary Canon of Maximal Category</td>
+</tr>
+<tr>
+<td><a href="functions/canons/"><code>canons</code></a></td>
+<td>Zn module</td>
+<td>Constructs a Regular Complementary Canon of Maximal Category from two rhythmic structures R and S representing the ground rhythm and the rhythm of entries of the voices</td>
+</tr>
+<tr>
+<td><a href="functions/card/"><code>card</code></a></td>
+<td>Zn module</td>
+<td>returns the number of best-normal-ordered pitch sets of <a href="../glossary/#gloss-cardinality">cardinality</a> <code>k</code> for an <code>n</code>-tone subdivision of the octave</td>
+</tr>
+<tr>
+<td><a href="functions/concat/"><code>concat</code></a></td>
+<td>score module</td>
+<td>appends one OM music class to another</td>
+</tr>
+<tr>
+<td><a href="functions/conditional/"><code>conditional</code></a></td>
+<td>control module</td>
+<td>evaluates a series of patches, returning the first non-<code>nil</code> value</td>
+</tr>
+<tr>
+<td><a href="functions/cons/"><code>cons</code></a></td>
+<td>LISP function</td>
+<td>returns a list</td>
+</tr>
+<tr>
+<td><a href="functions/cos/"><code>cos</code></a></td>
+<td>lisp module</td>
+<td>returns the cosine of <code>radians</code></td>
+</tr>
+<tr>
+<td><a href="functions/counter/"><code>counter (count)</code></a></td>
+<td>control module</td>
+<td>registers the number of times <code>what?</code> has a non-<code>nil</code> value</td>
+</tr>
+<tr>
+<td><a href="functions/create-list/"><code>create-list</code></a></td>
+<td>lists module</td>
+<td>Returns a list of <code>count</code> instances of <code>elem</code></td>
+</tr>
+<tr>
+<td><a href="functions/ctrlchg/"><code>ctrlchg</code></a></td>
+<td>midi module</td>
+<td>sends a MIDI Control Mode Change message</td>
+</tr>
+<tr>
+<td><a href="functions/decompo/"><code>decompo</code></a></td>
+<td>Zn module</td>
+<td>Factorizes a given integer in into a product of five primes (p<sup>1</sup> p<sup>2</sup> n<sup>1</sup> n<sup>2</sup> n<sup>3</sup>) corresponding to a the attributes of a Regular Compementary Canon of Maximal Category</td>
+</tr>
+<tr>
+<td><a href="functions/denominator/"><code>denominator</code></a></td>
+<td>lisp module</td>
+<td>returns the denominator of the canonical reduced form of <code>rational</code>.</td>
+</tr>
+<tr>
+<td><a href="functions/dx-x/"><code>dx-&gt;x</code></a></td>
+<td>series module</td>
+<td>constructs a list of numbers from <code>start</code> with intervals given by <code>list</code>.</td>
+</tr>
+<tr>
+<td><a href="functions/equal/"><code>equal</code></a></td>
+<td>lisp module</td>
+<td>returns <code>t</code> if the inputs are equivalent expressions</td>
+</tr>
+<tr>
+<td><a href="functions/expand-lst/"><code>expand-lst</code></a></td>
+<td>lists module</td>
+<td>returns a list expanded from a special syntax</td>
+</tr>
+<tr>
+<td><a href="functions/f-mc/"><code>f-&gt;mc</code></a></td>
+<td>conversions module</td>
+<td>converts frequencies in Hertz (Hz) to approximate midicent pitches</td>
+</tr>
+<tr>
+<td><a href="functions/factorize/"><code>factorize</code></a></td>
+<td>arithmetic module</td>
+<td>returns the prime decomposition of a number</td>
+</tr>
+<tr>
+<td><a href="functions/famille/"><code>famille</code></a></td>
+<td>Zn module</td>
+<td>returns a set complex of <a href="../glossary/#gloss-cardinality">cardinality</a> <code>k</code></td>
+</tr>
+<tr>
+<td><a href="functions/fibo-ser/"><code>fibo-ser</code></a></td>
+<td>series module</td>
+<td>generates a fibonacci series</td>
+</tr>
+<tr>
+<td><a href="functions/finaldo/"><code>finaldo (finally)</code></a></td>
+<td>control module</td>
+<td>activated on the final repetition of <code>omloop</code></td>
+</tr>
+<tr>
+<td><a href="functions/finale-export/"><code>finale-export</code></a></td>
+<td>score module</td>
+<td>Puts a <a href="classes/voice/"><code>Voice</code></a> or <a href="classes/poly/"><code>Poly</code></a> object on the clipboard so that Finale can import it.</td>
+</tr>
+<tr>
+<td><a href="functions/finale-import/"><code>finale-import</code></a></td>
+<td>score module</td>
+<td>Takes a Finale® clipping and puts it into a <a href="classes/voice/"><code>Voice</code></a> or <a href="classes/poly/"><code>Poly</code></a> object.</td>
+</tr>
+<tr>
+<td><a href="functions/first/"><code>first</code></a></td>
+<td>LISP function</td>
+<td>returns the first element of a list, using one-based addressing</td>
+</tr>
+<tr>
+<td><a href="functions/first-n/"><code>first-n</code></a></td>
+<td>lists module</td>
+<td>returns the first <em>n</em> elements of a list</td>
+</tr>
+<tr>
+<td><a href="functions/flatlisp/"><code>flat</code></a></td>
+<td>lists module</td>
+<td>removes imbrication (nesting) from lists</td>
+</tr>
+<tr>
+<td><a href="functions/floor/"><code>floor</code></a></td>
+<td>lisp module</td>
+<td>rounds a number down to the nearest integer</td>
+</tr>
+<tr>
+<td><a href="functions/forloop/"><code>forloop</code></a></td>
+<td>control module</td>
+<td>sets the number of repetitions in <code>omloop</code></td>
+</tr>
+<tr>
+<td><a href="functions/funcall/"><code>funcall</code></a></td>
+<td>LISP function</td>
+<td>returns the result of the evaluation of <code>function</code></td>
+</tr>
+<tr>
+<td><a href="functions/geometric-ser/"><code>geometric-ser</code></a></td>
+<td>series module</td>
+<td>generates a geometric series</td>
+</tr>
+<tr>
+<td><a href="functions/get-chords/"><code>get-chords</code></a></td>
+<td>score module</td>
+<td>extracts a list of <code>Chord</code> objects from an OM score class object</td>
+</tr>
+<tr>
+<td><a href="functions/get-maquette/"><code>get-maquette</code></a></td>
+<td>maquette module</td>
+<td>returns the <code>Maquette</code> to which a given <code>Temporalbox</code> object belongs.</td>
+</tr>
+<tr>
+<td><a href="functions/get-slot/"><code>get-slot</code></a></td>
+<td>data module</td>
+<td>returns the value of a slot of an object-instance</td>
+</tr>
+<tr>
+<td><a href="functions/group-list/"><code>group-list</code></a></td>
+<td>lists module</td>
+<td>returns a list divided into segments</td>
+</tr>
+<tr>
+<td><a href="functions/growing/"><code>growing?</code></a></td>
+<td>backtrack module</td>
+<td>returns <code>t</code> if the list is growing; otherwise, returns <code>nil</code></td>
+</tr>
+<tr>
+<td><a href="functions/included/"><code>included?</code></a></td>
+<td>sets module</td>
+<td>returns true if all the elements of <code>lst1</code> are also elements of <code>lst2</code>. Otherwise, returns <code>nil</code></td>
+</tr>
+<tr>
+<td><a href="functions/infocanons/"><code>infocanons</code></a></td>
+<td>Zn module</td>
+<td>Returns the number of voices and the number of attacks in the ground rhythm of a Regular Complementary Canon of Maximal Category of a given period.</td>
+</tr>
+<tr>
+<td><a href="functions/interlock/"><code>interlock</code></a></td>
+<td>lists module</td>
+<td>inserts elements of a list between those of another</td>
+</tr>
+<tr>
+<td><a href="functions/interpolation/"><code>interpolation</code></a></td>
+<td>arithmetic module</td>
+<td>interpolates between two numbers or lists</td>
+</tr>
+<tr>
+<td><a href="functions/last-elem/"><code>last-elem</code></a></td>
+<td>lists module</td>
+<td>returns the last element of a list</td>
+</tr>
+<tr>
+<td><a href="functions/last-n/"><code>last-n</code></a></td>
+<td>lists module</td>
+<td>returns the last <em>n</em> elements of a list</td>
+</tr>
+<tr>
+<td><a href="functions/length/"><code>length</code></a></td>
+<td>lisp module</td>
+<td>returns the number of elements in <code>sequence</code></td>
+</tr>
+<tr>
+<td><a href="functions/linear-fun/"><code>linear-fun</code></a></td>
+<td>functions module</td>
+<td>returns a <code>function object</code> for the linear function connecting the points represented by the input pairs</td>
+</tr>
+<tr>
+<td><a href="functions/list/"><code>list</code></a></td>
+<td>LISP function</td>
+<td>returns a list of <code>argument</code>s</td>
+</tr>
+<tr>
+<td><a href="functions/list-explode/"><code>list-explode</code></a></td>
+<td>lists module</td>
+<td>Divides <code>list</code> into <code>nlists</code> sublists of consecutive elements.</td>
+</tr>
+<tr>
+<td><a href="functions/list-filter/"><code>list-filter</code></a></td>
+<td>lists module</td>
+<td>Filters elements from a list using the <a href="../glossary/#gloss-predicate">predicate</a> <code>test</code>.</td>
+</tr>
+<tr>
+<td><a href="functions/list-max/"><code>list-max</code></a></td>
+<td>arithmetic module</td>
+<td>returns the greatest value in a tree</td>
+</tr>
+<tr>
+<td><a href="functions/list-min/"><code>list-min</code></a></td>
+<td>arithmetic module</td>
+<td>returns the smallest value in a tree</td>
+</tr>
+<tr>
+<td><a href="functions/list-modulo/"><code>list-modulo</code></a></td>
+<td>lists module</td>
+<td>Breaks a list down into sublists of elements at regular intervals</td>
+</tr>
+<tr>
+<td><a href="functions/list-of-chords-in/"><code>list-of-chords-in</code></a></td>
+<td>backtrack module</td>
+<td>Defines a list of <code>a-chord-in</code>s, i.e. a list of all-different and sorted lists of Screamer variables</td>
+</tr>
+<tr>
+<td><a href="functions/list-of-int-between/"><code>list-of-integers-between</code></a></td>
+<td>backtrack module</td>
+<td>defines a list of Screamer variables within the specified interval</td>
+</tr>
+<tr>
+<td><a href="functions/list-of-members-of/"><code>list-of-members-of</code></a></td>
+<td>backtrack module</td>
+<td>Defines a list of Screamer variables according to domains</td>
+</tr>
+<tr>
+<td><a href="functions/listing/"><code>listing</code></a></td>
+<td>control module</td>
+<td>returns the results of <code>omloop</code> in a list</td>
+</tr>
+<tr>
+<td><a href="functions/listloop/"><code>listloop</code></a></td>
+<td>control module</td>
+<td>Enumerates the elements of a list within <code>omloop</code></td>
+</tr>
+<tr>
+<td><a href="functions/loopdo/"><code>loopdo (eachTime)</code></a></td>
+<td>control module</td>
+<td>activated at each repetition of <code>omloop</code> except the last</td>
+</tr>
+<tr>
+<td><a href="functions/mapcan/"><code>mapcan</code></a></td>
+<td>LISP function</td>
+<td>returns the results of several evaluations of <code>function</code> as a single entity</td>
+</tr>
+<tr>
+<td><a href="functions/mapcar/"><code>mapcar</code></a></td>
+<td>LISP function</td>
+<td>returns the results of several evaluations of <code>function</code> as a list</td>
+</tr>
+<tr>
+<td><a href="functions/maquette2obj/"><code>maquette2obj</code></a></td>
+<td>score module</td>
+<td>Makes a transcription of a <a href="../glossary/#gloss-maquette"><code>Maquette</code></a> object suitable for use in a <a href="classes/poly/"><code>Poly</code></a> or <a href="classes/multi-seq/"><code>Multi-seq</code></a>.</td>
+</tr>
+<tr>
+<td><a href="functions/mask/"><code>mask</code></a></td>
+<td>score module</td>
+<td>Uses one <code>Voice</code> as a rhythmic mask for another</td>
+</tr>
+<tr>
+<td><a href="functions/mat-trans/"><code>mat-trans</code></a></td>
+<td>lists module</td>
+<td>returns a matrix with the rows and columns exchanged</td>
+</tr>
+<tr>
+<td><a href="functions/maxi/"><code>maxi (max)</code></a></td>
+<td>control module</td>
+<td>returns the maximum value present among its collected elements</td>
+</tr>
+<tr>
+<td><a href="functions/mc-f/"><code>mc-&gt;f</code></a></td>
+<td>conversions module</td>
+<td>converts midicent pitches to frequencies in Hertz (Hz)</td>
+</tr>
+<tr>
+<td><a href="functions/merger/"><code>merger</code></a></td>
+<td>score module</td>
+<td>Superimposes one <code>Voice</code> or <code>Measure</code> object on another</td>
+</tr>
+<tr>
+<td><a href="functions/mf-info/"><code>mf-info</code></a></td>
+<td>midi module</td>
+<td>creates a tree describing a MIDI file</td>
+</tr>
+<tr>
+<td><a href="functions/midi-o/"><code>midi-o</code></a></td>
+<td>midi module</td>
+<td>sends midi data</td>
+</tr>
+<tr>
+<td><a href="functions/minim/"><code>minim (min)</code></a></td>
+<td>control module</td>
+<td>returns the minimum value present among its collected elements</td>
+</tr>
+<tr>
+<td><a href="functions/mktree/"><code>mktree</code></a></td>
+<td>score module</td>
+<td>Constructs a rhythm tree from a list of <code>rational</code>s (fractions)</td>
+</tr>
+<tr>
+<td><a href="functions/nth/"><code>nth</code></a></td>
+<td>LISP function</td>
+<td>returns the <em>n<sup>th</sup></em> of a list</td>
+</tr>
+<tr>
+<td><a href="functions/nth-random/"><code>nth-random</code></a></td>
+<td>combinatorial module</td>
+<td>returns a randomly chosen element of a list</td>
+</tr>
+<tr>
+<td><a href="functions/nthcdr/"><code>nthcdr</code></a></td>
+<td>LISP function</td>
+<td>returns <code>list</code> without its first <em>n</em> elements</td>
+</tr>
+<tr>
+<td><a href="functions/numerator/"><code>numerator</code></a></td>
+<td>lisp module</td>
+<td>returns the numerator of the canonical reduced form of <code>rational</code>.</td>
+</tr>
+<tr>
+<td><a href="functions/ommultiply/"><code>om*</code></a></td>
+<td>arithmetic module</td>
+<td>returns the product of two numbers or lists</td>
+</tr>
+<tr>
+<td><a href="functions/omplus/"><code>om+</code></a></td>
+<td>arithmetic module</td>
+<td>returns the sum of two numbers or lists</td>
+</tr>
+<tr>
+<td><a href="functions/omminus/"><code>om-</code></a></td>
+<td>arithmetic module</td>
+<td>returns the difference of two numbers or lists</td>
+</tr>
+<tr>
+<td><a href="functions/om-abs/"><code>om-abs</code></a></td>
+<td>arithmetic module</td>
+<td>returns the absolute value</td>
+</tr>
+<tr>
+<td><a href="functions/ometothen/"><code>om-e</code></a></td>
+<td>arithmetic module</td>
+<td>returns e to a given power</td>
+</tr>
+<tr>
+<td><a href="functions/om-log/"><code>om-log</code></a></td>
+<td>arithmetic module</td>
+<td>returns the natural logarithm of a number</td>
+</tr>
+<tr>
+<td><a href="functions/om-max/"><code>om-max</code></a></td>
+<td>arithmetic module</td>
+<td>returns the larger of two values</td>
+</tr>
+<tr>
+<td><a href="functions/om-mean/"><code>om-mean</code></a></td>
+<td>arithmetic module</td>
+<td>returns the arithmetic mean of numbers in a list</td>
+</tr>
+<tr>
+<td><a href="functions/om-min/"><code>om-min</code></a></td>
+<td>arithmetic module</td>
+<td>returns the smaller of two values</td>
+</tr>
+<tr>
+<td><a href="functions/om-random/"><code>om-random</code></a></td>
+<td>arithmetic module</td>
+<td>generates a psuedo-random number</td>
+</tr>
+<tr>
+<td><a href="functions/om-round/"><code>om-round</code></a></td>
+<td>arithmetic module</td>
+<td>Rounds a number or numbers</td>
+</tr>
+<tr>
+<td><a href="functions/om-scale/"><code>om-scale</code></a></td>
+<td>arithmetic module</td>
+<td>scales a list based on new maximum and minimum values</td>
+</tr>
+<tr>
+<td><a href="functions/om-scalesum/"><code>om-scale/sum</code></a></td>
+<td>arithmetic module</td>
+<td>scales a list based on a new sum</td>
+</tr>
+<tr>
+<td><a href="functions/omdivide/"><code>om/</code></a></td>
+<td>arithmetic module</td>
+<td>returns the quotient of two numbers or lists</td>
+</tr>
+<tr>
+<td><a href="functions/omeucdivide/"><code>om//</code></a></td>
+<td>arithmetic module</td>
+<td>performs euclidian division (division with remainder)on two numbers or lists</td>
+</tr>
+<tr>
+<td><a href="functions/omnotequal/"><code>om/=</code></a></td>
+<td>predicates module</td>
+<td>returns <code>t</code> if <code>self</code> and <code>num</code> are not equal.</td>
+</tr>
+<tr>
+<td><a href="functions/omlessthan/"><code>om&lt;</code></a></td>
+<td>predicates module</td>
+<td>returns <code>t</code> if <code>self</code> is less than <code>num</code></td>
+</tr>
+<tr>
+<td><a href="functions/omlessorequal/"><code>om&lt;=</code></a></td>
+<td>predicates module</td>
+<td>returns <code>t</code> if <code>self</code> is less than or equal to <code>num</code></td>
+</tr>
+<tr>
+<td><a href="functions/omequal/"><code>om=</code></a></td>
+<td>predicates module</td>
+<td>returns <code>t</code> if <code>self</code> and <code>num</code> are equal</td>
+</tr>
+<tr>
+<td><a href="functions/omgreaterthan/"><code>om&gt;</code></a></td>
+<td>predicates module</td>
+<td>returns <code>t</code> if <code>self</code> is more than <code>num</code></td>
+</tr>
+<tr>
+<td><a href="functions/omgreaterorequal/"><code>om&gt;=</code></a></td>
+<td>predicates module</td>
+<td>returns <code>t</code> if <code>self</code> is more than or equal to <code>num</code></td>
+</tr>
+<tr>
+<td><a href="functions/ompower/"><code>om^</code></a></td>
+<td>arithmetic module</td>
+<td>raises a number to a given power</td>
+</tr>
+<tr>
+<td><a href="functions/omand/"><code>omand</code></a></td>
+<td>predicates module</td>
+<td>performs boolean logical <strong>and</strong></td>
+</tr>
+<tr>
+<td><a href="functions/omif/"><code>omif</code></a></td>
+<td>control module</td>
+<td>returns <code>action</code> or <code>else</code> according to <code>test</code></td>
+</tr>
+<tr>
+<td><a href="functions/omloop/"><code>omloop</code></a></td>
+<td>control module</td>
+<td>a multipurpose function for writing program <a href="../glossary/#gloss-loop">loops</a></td>
+</tr>
+<tr>
+<td><a href="functions/omor/"><code>omor</code></a></td>
+<td>predicates module</td>
+<td>performs boolean logical <strong>or</strong></td>
+</tr>
+<tr>
+<td><a href="functions/omquantify/"><code>omquantify</code></a></td>
+<td>score module</td>
+<td>performs a rhythmic transcription, converting a list of durations into a rhythm tree</td>
+</tr>
+<tr>
+<td><a href="functions/onlistloop/"><code>onlistloop</code></a></td>
+<td>control module</td>
+<td>Enumerates consecutive groups of the elements of a list within <code>omloop</code></td>
+</tr>
+<tr>
+<td><a href="functions/orbites/"><code>orbites</code></a></td>
+<td>Zn module</td>
+<td>returns a list of set classes of <a href="../glossary/#gloss-cardinality">cardinality</a> <code>k</code> for an <code>n</code>-tone octave.</td>
+</tr>
+<tr>
+<td><a href="functions/patterns/"><code>patterns</code></a></td>
+<td>Zn module</td>
+<td>Returns two rhythmic patterns of period <code>n</code> that, when used to construct a canon of <code>l</code> voices, produce a Regular Complementary Canon of Maximal Category.</td>
+</tr>
+<tr>
+<td><a href="functions/permut-random/"><code>permut-random</code></a></td>
+<td>combinatorial module</td>
+<td>returns the list with a random order of elements</td>
+</tr>
+<tr>
+<td><a href="functions/permutations/"><code>permutations</code></a></td>
+<td>combinatorial module</td>
+<td>returns a exhaustive list of all the permutations of a list</td>
+</tr>
+<tr>
+<td><a href="functions/pgmout/"><code>pgmout</code></a></td>
+<td>midi module</td>
+<td>sends a MIDI program (patch) change message</td>
+</tr>
+<tr>
+<td><a href="functions/pitchbend/"><code>pitchbend</code></a></td>
+<td>midi module</td>
+<td>sends a MIDI pitch wheel controller message</td>
+</tr>
+<tr>
+<td><a href="functions/pitchwheel/"><code>pitchwheeel</code></a></td>
+<td>midi module</td>
+<td>sends a MIDI pitch wheel controller message</td>
+</tr>
+<tr>
+<td><a href="functions/play/"><code>play</code></a></td>
+<td>maquette module</td>
+<td>causes playback of OM music objects</td>
+</tr>
+<tr>
+<td><a href="functions/polykeypres/"><code>polykeypres</code></a></td>
+<td>midi module</td>
+<td>sends a MIDI key pressure message</td>
+</tr>
+<tr>
+<td><a href="functions/posn-match/"><code>posn-match</code></a></td>
+<td>lists module</td>
+<td>Constructs a new list from a list of elements and a list of ordinal references</td>
+</tr>
+<tr>
+<td><a href="functions/posn-order/"><code>posn-order</code></a></td>
+<td>combinatorial module</td>
+<td>returns an index of ordinals positions for a given sort function performed on a list</td>
+</tr>
+<tr>
+<td><a href="functions/prime-ser/"><code>prime-ser</code></a></td>
+<td>series module</td>
+<td>generates a list of prime numbers</td>
+</tr>
+<tr>
+<td><a href="functions/prime/"><code>prime?</code></a></td>
+<td>predicates module</td>
+<td>returns <code>t</code> if <code>n</code> is a prime number.</td>
+</tr>
+<tr>
+<td><a href="functions/range-filter/"><code>range-filter</code></a></td>
+<td>lists module</td>
+<td>Filters elements of a tree based on their ordinal position</td>
+</tr>
+<tr>
+<td><a href="functions/reduce-tree/"><code>reduce-tree</code></a></td>
+<td>arithmetic module</td>
+<td>applies a commutative binary function throughout a tree</td>
+</tr>
+<tr>
+<td><a href="functions/remove/"><code>remove</code></a></td>
+<td>LISP function</td>
+<td>returns a list with certain items removed</td>
+</tr>
+<tr>
+<td><a href="functions/remove-dup/"><code>remove-dup</code></a></td>
+<td>lists module</td>
+<td>returns list without repetitions</td>
+</tr>
+<tr>
+<td><a href="functions/removetemporalbox/"><code>removetemporalbox</code></a></td>
+<td>maquette module</td>
+<td>removes <a href="../manual/concepts/maquettes/#temporalbox"><code>Temporalbox</code></a>es from <code>Maquette</code>s</td>
+</tr>
+<tr>
+<td><a href="functions/repeat-n/"><code>repeat-n</code></a></td>
+<td>control module</td>
+<td>evaluates <code>self</code> <code>num</code> times</td>
+</tr>
+<tr>
+<td><a href="functions/rest/"><code>rest</code></a></td>
+<td>LISP function</td>
+<td>returns the <a href="../glossary/#gloss-cdr">cdr</a> of <code>list</code></td>
+</tr>
+<tr>
+<td><a href="functions/reverse/"><code>reverse</code></a></td>
+<td>LISP function</td>
+<td>returns <code>sequence</code> backwards</td>
+</tr>
+<tr>
+<td><a href="functions/rotate/"><code>rotate</code></a></td>
+<td>combinatorial module</td>
+<td>returns a list with its elements rotated</td>
+</tr>
+<tr>
+<td><a href="functions/samplefun/"><code>samplefun</code></a></td>
+<td>functions module</td>
+<td>samples a function's output at defined intervals</td>
+</tr>
+<tr>
+<td><a href="functions/save-as-etf/"><code>save-as-etf</code></a></td>
+<td>score module</td>
+<td>Saves a <a href="classes/voice/"><code>Voice</code></a> or <a href="classes/poly/"><code>Poly</code></a> object as an <a href="../glossary/#gloss-etf">ETF</a> (Enigma Transportable File).</td>
+</tr>
+<tr>
+<td><a href="functions/save-as-midi/"><code>save-as-midi</code></a></td>
+<td>midi module</td>
+<td>creates a MIDI file from an OM music class object</td>
+</tr>
+<tr>
+<td><a href="functions/second/"><code>second</code></a></td>
+<td>LISP function</td>
+<td>returns the second element of a list, using one-based addressing</td>
+</tr>
+<tr>
+<td><a href="functions/select/"><code>select</code></a></td>
+<td>score module</td>
+<td>extracts part of an OM score class object</td>
+</tr>
+<tr>
+<td><a href="functions/sequence/"><code>sequence</code></a></td>
+<td>control module</td>
+<td>evaluates a series of patches</td>
+</tr>
+<tr>
+<td><a href="functions/sin/"><code>sin</code></a></td>
+<td>lisp module</td>
+<td>returns the sine of <code>radians</code></td>
+</tr>
+<tr>
+<td><a href="functions/sort/"><code>sort.</code></a></td>
+<td>combinatorial module</td>
+<td>returns a sorted list according to a test</td>
+</tr>
+<tr>
+<td><a href="functions/sqr/"><code>sqr</code></a></td>
+<td>lisp module</td>
+<td>returns the square of <code>n</code></td>
+</tr>
+<tr>
+<td><a href="functions/sqrt/"><code>sqrt</code></a></td>
+<td>lisp module</td>
+<td>returns the principal square root of <code>number</code></td>
+</tr>
+<tr>
+<td><a href="functions/subs-posn/"><code>subs-posn</code></a></td>
+<td>lists module</td>
+<td>replaces select elements of a list</td>
+</tr>
+<tr>
+<td><a href="functions/sum/"><code>sum</code></a></td>
+<td>control module</td>
+<td>returns the sum of its collected elements</td>
+</tr>
+<tr>
+<td><a href="functions/sysex/"><code>sysex</code></a></td>
+<td>midi module</td>
+<td>sends a MIDI sysex (system exclusive) message</td>
+</tr>
+<tr>
+<td><a href="functions/table-filter/"><code>table-filter</code></a></td>
+<td>lists module</td>
+<td>Filters sublists from a tree using the <a href="../glossary/#gloss-predicate">predicate</a> <code>test</code>.</td>
+</tr>
+<tr>
+<td><a href="functions/tan/"><code>tan</code></a></td>
+<td>lisp module</td>
+<td>returns the tangent of <code>radians</code></td>
+</tr>
+<tr>
+<td><a href="functions/temporalboxes/"><code>temporalboxes</code></a></td>
+<td>maquette module</td>
+<td>extracts a list of <a href="../manual/concepts/maquettes/#temporalbox"><code>Temporalbox</code></a>es from a <code>Maquette</code></td>
+</tr>
+<tr>
+<td><a href="functions/Funcref.Intro/"><code>the exact name of the function</code></a></td>
+<td>the OM module containing the function</td>
+<td>a brief description of what the function does</td>
+</tr>
+<tr>
+<td><a href="functions/third/"><code>third</code></a></td>
+<td>LISP function</td>
+<td>returns the third element of a list, using one-based addressing</td>
+</tr>
+<tr>
+<td><a href="functions/volume/"><code>volume</code></a></td>
+<td>midi module</td>
+<td>sends a MIDI volume message</td>
+</tr>
+<tr>
+<td><a href="functions/whileloop/"><code>whileloop</code></a></td>
+<td>control module</td>
+<td>Allows repetition in <code>omloop</code> to continue as long as a condition is met</td>
+</tr>
+<tr>
+<td><a href="functions/x-dx/"><code>x-&gt;dx</code></a></td>
+<td>series module</td>
+<td>returns a list of the intervals between values of a list</td>
+</tr>
+<tr>
+<td><a href="functions/x-append/"><code>x-append</code></a></td>
+<td>lists module</td>
+<td>combines two or more lists into a single one</td>
+</tr>
+<tr>
+<td><a href="functions/x-diff/"><code>x-diff</code></a></td>
+<td>sets module</td>
+<td>returns a list wth all the elements present in <code>l1?</code> and <code>list</code> but not in <code>l2?</code>.</td>
+</tr>
+<tr>
+<td><a href="functions/x-intersect/"><code>x-intersect</code></a></td>
+<td>sets module</td>
+<td>returns the common elements of several lists</td>
+</tr>
+<tr>
+<td><a href="functions/x-union/"><code>x-union</code></a></td>
+<td>sets module</td>
+<td>merges two sets</td>
+</tr>
+<tr>
+<td><a href="functions/x-xor/"><code>x-xor</code></a></td>
+<td>sets module</td>
+<td>performs a <code>XOR</code> (exclusive <code>OR</code> on two or more lists</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../manual/editors/textfile/" class="md-footer__link md-footer__link--prev" aria-label="Previous: The Textfile Editor">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                The Textfile Editor
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="omloop/" class="md-footer__link md-footer__link--next" aria-label="Next: omloop and Components">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                omloop and Components
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,2906 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://openmusic-project.github.io/documentation/OM-Documentation/glossary/">
+      
+      
+        <link rel="prev" href="../../ML2-EN/07-Operators/DSP/">
+      
+      
+        <link rel="next" href="../../OM-Libraries/glossary/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>OM-Documentation - IRCAM OpenMusic Documentation</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#glossary" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="IRCAM OpenMusic Documentation" class="md-header__button md-logo" aria-label="IRCAM OpenMusic Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            IRCAM OpenMusic Documentation
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              OM-Documentation
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../OM-Documentation/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OpenMusic
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../OM-Tutorials/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM Tutorials
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../OM-Libraries/Index/OM-Libraries/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM Libraries
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../OM-Libraries/OM-Chant/OM-Chant/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OM-Chant
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../OMChroma-Documentation/OMChroma/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  OMChroma
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../ML2-EN/ML2-Doc-EN/about/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Musique Lab 2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="./" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Glossary
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="IRCAM OpenMusic Documentation" class="md-nav__button md-logo" aria-label="IRCAM OpenMusic Documentation" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    IRCAM OpenMusic Documentation
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../OM-Documentation/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OpenMusic
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../OM-Tutorials/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Tutorials
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../OM-Libraries/Index/OM-Libraries/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM Libraries
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../OM-Libraries/OM-Chant/OM-Chant/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM-Chant
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../OMChroma-Documentation/OMChroma/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OMChroma
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../ML2-EN/ML2-Doc-EN/about/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Musique Lab 2
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glossary
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Glossary
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM-Documentation
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM-Documentation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#def-absolutepathname" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Absoluate Pathname
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-atom" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atom
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-bpf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Break Point Function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-cadr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAR, CDR, CADR, CDDR, CADDR...
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-chord-seq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chord-Seq
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-class" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Class
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-clos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CLOS – Common Lisp Object System –
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-commonlisp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Lisp
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-container" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Container
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-contextualmenu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contextual menu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-currying" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Currying
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-directory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Directory
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-def" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ETF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-evaluate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evaluation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-factory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Factory Box
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-first-class-object" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        First Class Object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-functional-abstraction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Functional Abstraction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-generic-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generic Function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-global-variable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Global variable
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-group1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Group
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-inheritance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inheritance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-instance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Instance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-internal-eval" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Internal Evaluation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-iteration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Iteration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-legato" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Legato
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Library
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-listener" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lisp Listener
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-lisppackage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lisp Package
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        List
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-maquette" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Maquette
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Matrix
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-measure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Measure
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Method
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-midicent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Midicent
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-ntomc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        n-&gt;mc
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-name" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Name
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-object" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-object-oriented-programming" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Object-Oriented programming
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-ofset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Offset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-om-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OM Function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-om-object" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OM Object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-onset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Onset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Package
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-parentdirectory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parent Directory
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-ptfunction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Partial Tracking
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-patcheditor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch Editor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-persistance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Persistent object/document, Persistence
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-predicate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Predicate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-recursion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursion
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-relativepathname" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relative Pathname
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-rhythm-tree" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rhythm Tree
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-score-object" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Score Object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-slot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Slot
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-string" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        String
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-subclass" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Subclass
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-quantization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Subdivisions of the Whole Note
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-temporalobject" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Temporal object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-tempbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TemporalBox
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-user-evaluation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        User Evaluation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-dynamic-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        User Library
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-voice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Voice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-workspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workspace
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-xml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        XML
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OM-Libraries/glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OM-Libraries
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#def-absolutepathname" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Absoluate Pathname
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-argument" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Argument
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-atom" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Atom
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-bpf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Break Point Function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-cadr" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CAR, CDR, CADR, CDDR, CADDR...
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-chord-seq" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Chord-Seq
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-class" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Class
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-clos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        CLOS – Common Lisp Object System –
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-commonlisp" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common Lisp
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-container" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Container
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-contextualmenu" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contextual menu
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-currying" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Currying
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-directory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Directory
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-def" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ETF
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-evaluate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Evaluation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-factory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Factory Box
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-first-class-object" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        First Class Object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-functional-abstraction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Functional Abstraction
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-generic-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Generic Function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-global-variable" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Global variable
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-group1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Group
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-inheritance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inheritance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-instance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Instance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-internal-eval" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Internal Evaluation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-iteration" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Iteration
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-legato" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Legato
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Library
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-listener" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lisp Listener
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-lisppackage" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Lisp Package
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        List
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-maquette" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Maquette
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-matrix" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Matrix
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-measure" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Measure
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-method" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Method
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-midicent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Midicent
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-ntomc" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        n-&gt;mc
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-name" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Name
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-object" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-object-oriented-programming" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Object-Oriented programming
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-ofset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Offset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-om-function" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OM Function
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-om-object" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        OM Object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-onset" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Onset
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-package" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Package
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-parentdirectory" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Parent Directory
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-ptfunction" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Partial Tracking
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-patch" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-patcheditor" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patch Editor
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-persistance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Persistent object/document, Persistence
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-predicate" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Predicate
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-recursion" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Recursion
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-relativepathname" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Relative Pathname
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-rhythm-tree" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rhythm Tree
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-score-object" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Score Object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-slot" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Slot
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-string" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        String
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-subclass" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Subclass
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-quantization" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Subdivisions of the Whole Note
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-temporalobject" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Temporal object
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-tempbox" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TemporalBox
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-user-evaluation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        User Evaluation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-dynamic-library" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        User Library
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-voice" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Voice
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-workspace" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workspace
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#def-xml" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        XML
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="glossary">Glossary<a class="headerlink" href="#glossary" title="Permanent link">&para;</a></h1>
+<h3 id="def-absolutepathname">Absoluate Pathname<a class="headerlink" href="#def-absolutepathname" title="Permanent link">&para;</a></h3>
+<p>An absolute pathname, also referred to as an absolute path or a full path, is the location of a filesystem object – file, directory or link– relative to the <strong>root directory</strong>.</p>
+<h3 id="def-argument">Argument<a class="headerlink" href="#def-argument" title="Permanent link">&para;</a></h3>
+<p>An argument represents a parameter upon which a function operates. For instance, the (om+ x y) function has two arguments : <em>x</em> and <em>y</em>.</p>
+<h3 id="def-atom">Atom<a class="headerlink" href="#def-atom" title="Permanent link">&para;</a></h3>
+<p>An elementary item, number, symbol, string. An atom can be part of a list.</p>
+<h3 id="def-bpf">Break Point Function<a class="headerlink" href="#def-bpf" title="Permanent link">&para;</a></h3>
+<p>A "break-point" function is a function defined by a finite number of points (x,y).</p>
+<h3 id="def-cadr">CAR, CDR, CADR, CDDR, CADDR...<a class="headerlink" href="#def-cadr" title="Permanent link">&para;</a></h3>
+<p>Elementary Lisp functions, allowing the access to one or more elements in a list.</p>
+<p>Lisp fonctions are actually linked list. Lists are actually "conses" (or "pairs") made of a first element and a pointer to the rest (or "tail") of the list (another cons). These two parts of the list are accessed with the CAR and CDR functions, respectively.</p>
+<p>Let the following list be : (A B C D).</p>
+<p>CAR (A B C D) = A.</p>
+<p>CDR (A B C D) = (B C D).</p>
+<p>CDR (B) =&gt; NIL [this list has no CDR]</p>
+<p>"CAR" and "CDR" are technical terms which originally refer to the way data is handled by the computer. CAR is the acronym of "Contents of the Address part of Register number". CDR is the acronym of "Contents of the Decrement part of Register number".</p>
+<p>The rest of the functions below are built upon these two kernel accessors.</p>
+<p>CADR (A B C D) = B. CADR means CAR of the CDR.</p>
+<p>CDDR (A B C D) = (C D). CDDR means CDR of the CDR.</p>
+<p>CADDR (A B C D) = C. CADDR means CAR of the CDDR.</p>
+<p>NTHCDR (A B C D) = NTH CDR of the list – N must be specified as argument. NTHCDR 3 (A B C D) = (D).</p>
+<p>And so on...</p>
+<h3 id="def-chord-seq">Chord-Seq<a class="headerlink" href="#def-chord-seq" title="Permanent link">&para;</a></h3>
+<p>OM name of a chord sequence. By extension, a note sequence, since a single note can be considered a chord.</p>
+<h3 id="def-class">Class<a class="headerlink" href="#def-class" title="Permanent link">&para;</a></h3>
+<p>A category of objects sharing common properties – characteristics and behaviour. A class specifies the internal structure and behaviour of an object. In OM, it is represented in a patch by a factory box that can produce an instance of a class.</p>
+<p>See also : Object, Instance</p>
+<h3 id="def-clos">CLOS – Common Lisp Object System –<a class="headerlink" href="#def-clos" title="Permanent link">&para;</a></h3>
+<p>CLOS is an object-oriented programming protocol defined in the Common Lisp language specification. It is based on classes, instances of classes, generic functions and methods to be used in Lisp programs.</p>
+<p>See also : Class, Function, Generic Function, Method, Instance.</p>
+<h3 id="def-commonlisp">Common Lisp<a class="headerlink" href="#def-commonlisp" title="Permanent link">&para;</a></h3>
+<p>Common Lisp is a programming language. It is a particular and widespread dialect of Lisp. The main programming paradigm in Lisp is called "functional programming", for which everything can be considered a function. Lisp is particularly suited to symbolic processing and has been widely used in the computer-music community as a base language for compositional environments.</p>
+<h3 id="def-container">Container<a class="headerlink" href="#def-container" title="Permanent link">&para;</a></h3>
+<p>In OM, a container is an object that contains a number of sub objects, including other containers as well. For instance, a <em>chord-seq</em> that contains <em>chords</em>, a <em>chord</em> that contains <em>notes</em>, a <em>maquette</em> that contains <em>temporal objects</em>, etc.</p>
+<h3 id="def-contextualmenu">Contextual menu<a class="headerlink" href="#def-contextualmenu" title="Permanent link">&para;</a></h3>
+<p>A pop up menu that allows to choose actions to be performed upon an object.</p>
+<p>⤷ <kbd>Ctrl</kbd> click or right click in an OM window or on one of its item.</p>
+<h3 id="def-currying">Currying<a class="headerlink" href="#def-currying" title="Permanent link">&para;</a></h3>
+<p>Reducing the number of arguments of a lambda function by assigning values to some of them.</p>
+<h3 id="def-directory">Directory<a class="headerlink" href="#def-directory" title="Permanent link">&para;</a></h3>
+<p>Corresponds to the "directory'' concept in many host file systems: the name of a group of related files (typically those belonging to a single user or project).</p>
+<h3 id="def-def">ETF<a class="headerlink" href="#def-def" title="Permanent link">&para;</a></h3>
+<p>Extensible Transportable Format, originally developped by  <strong>Finale</strong> .</p>
+<h3 id="def-evaluate">Evaluation<a class="headerlink" href="#def-evaluate" title="Permanent link">&para;</a></h3>
+<p>In Lisp, evaluating an expression amounts to interpreting and reducing its contents in order to return a result.</p>
+<p>In OM, visual programs represent Lisp expressions and evaluating a box triggers the calculus that will determine the value of these expressions.</p>
+<p>Any kind of box can be evaluated and return something. To evaluate a box, ⤷ Click and press <kbd>v</kbd> or <kbd>Cmd</kbd> click on an outlet.</p>
+<h3 id="def-factory">Factory Box<a class="headerlink" href="#def-factory" title="Permanent link">&para;</a></h3>
+<p>A box used for creating an instance, or exemplar, of a given class within a visual program.</p>
+<h3 id="def-first-class-object">First Class Object<a class="headerlink" href="#def-first-class-object" title="Permanent link">&para;</a></h3>
+<p>A first-class object is an entity which can be passed as a parameter to a function, returned from a function, or assigned into the variable of a program.</p>
+<h3 id="def-function">Function<a class="headerlink" href="#def-function" title="Permanent link">&para;</a></h3>
+<p>A portion of code within a larger program, which performs a specific task. Operates upon 0 or more parameters and returns a value.</p>
+<h3 id="def-functional-abstraction">Functional Abstraction<a class="headerlink" href="#def-functional-abstraction" title="Permanent link">&para;</a></h3>
+<p>A functional abstraction is a program whose some elements can become <em>variables</em>, via connections to the outside environment. Hence, this program must have inputs or outputs that can be connected to external variable elements. The resulting functional abstraction can then be embedded into other programs to be used as a functional component.</p>
+<h3 id="def-generic-function">Generic Function<a class="headerlink" href="#def-generic-function" title="Permanent link">&para;</a></h3>
+<p>In object oriented programming, a generic function is a collection of methods – elementary specialized functions – with the same name and argument structure, but with arguments typed differently.</p>
+<p>See also : Method</p>
+<h3 id="def-global-variable">Global variable<a class="headerlink" href="#def-global-variable" title="Permanent link">&para;</a></h3>
+<p>An instance of OM object that has been saved in order to be used in other programs. Global variables are visible from the <strong>Library</strong> window and stored as <em>.omi</em> files in the <code>Globals</code> folder of the workspace.</p>
+<h3 id="def-group1">Group<a class="headerlink" href="#def-group1" title="Permanent link">&para;</a></h3>
+<p>An internal subdivision, that is, a list of proportions within a measure. A group can enclose a sub group. Basic examples are tuplets, groups of eighth, sixteenth notes. Groups of quarter, semibreves, whole notes or any other values are also admitted in rhythm trees.</p>
+<p>For instance :</p>
+<p>(? ((4//4 ( (2 ( 1 1)) (1 ( 1 (1 (1 1 1)))) (1 (1 1 1 1 1)) )))).</p>
+<p>This one measure tree has one group – two quarter notes – , one group with a sub group – one eighth note and a sixteenth notes triplet, and a last group – a quintuplet.</p>
+<p><img alt="" src="../07-ScoreObjects/ScoreImages/group1.icon.png" /></p>
+<h3 id="def-inheritance">Inheritance<a class="headerlink" href="#def-inheritance" title="Permanent link">&para;</a></h3>
+<p>The ability of a class to inherit properties from another class – then called a superclass – , and to have its own additional properties.</p>
+<h3 id="def-instance">Instance<a class="headerlink" href="#def-instance" title="Permanent link">&para;</a></h3>
+<p>An actual object created at runtime, out of a given class. In OM, more specifically, an object created when evaluating a factory box. An instance can be saved as a global variable.</p>
+<p>⤷ <kbd>SHIFT</kbd> click on an outlet – especially the first outlet representing the self, the whole object – of a factory box to materialize an instance.</p>
+<h3 id="def-internal-eval">Internal Evaluation<a class="headerlink" href="#def-internal-eval" title="Permanent link">&para;</a></h3>
+<p>Evaluation of a box by OM, triggered by a user evaluation, or by the internal evaluation of an upstream box connected to it.</p>
+<h3 id="def-iteration">Iteration<a class="headerlink" href="#def-iteration" title="Permanent link">&para;</a></h3>
+<p>The repetition of a process within a computer program.</p>
+<p>See also : Recursion.</p>
+<h3 id="def-legato">Legato<a class="headerlink" href="#def-legato" title="Permanent link">&para;</a></h3>
+<p>Percentage of time between two chords onsets. If legato = 100, the duration of the notes will last until the next chord. The legato value must be an atom, which means that all chords will have the same legato percentage.</p>
+<h3 id="def-library">Library<a class="headerlink" href="#def-library" title="Permanent link">&para;</a></h3>
+<p>A library is a set of tools, or framework, used by an application – like OM – to execute specific tasks.</p>
+<h3 id="def-listener">Lisp Listener<a class="headerlink" href="#def-listener" title="Permanent link">&para;</a></h3>
+<p>A Lisp communication interface displaying results of computations, warnings or error messages, and where Lisp expressions – programs – can be evaluated.</p>
+<h3 id="def-lisppackage">Lisp Package<a class="headerlink" href="#def-lisppackage" title="Permanent link">&para;</a></h3>
+<p>In Lisp, a package is a means to gather symbols, such as functions, variables or class names, within a same specific name space. You are always working in a "current" package, which can be changed with the command (in-package "my-package").</p>
+<p>In orde to use items defined in other packages (unless these item's names are "exported" to the current package), it is generally necessary to type the package name (or "nickname"), separated by " : :", before the usual name ( Ex. : om : :om+ ).</p>
+<p>The default package in OM is "OPENMUSIC" or "OM". The default package in Common Lisp is "CL-USER".</p>
+<h3 id="def-list">List<a class="headerlink" href="#def-list" title="Permanent link">&para;</a></h3>
+<p>A finite ordered sequence of elements delineated by two parenthesis, where each element itself is an atom or a list.</p>
+<p>See also : Atom.</p>
+<h3 id="def-maquette">Maquette<a class="headerlink" href="#def-maquette" title="Permanent link">&para;</a></h3>
+<p><img alt="" src="../03-Environment/Workspace/Images/maqutte.icon.png" /></p>
+<p>A hybrid of visual program and sequencer, a programming unit provided with a time dimension, where musical material is organized in a time oriented structure.</p>
+<h3 id="def-matrix">Matrix<a class="headerlink" href="#def-matrix" title="Permanent link">&para;</a></h3>
+<p>A matrix is a rectangular array of <em>m***n</em> numbers, with <em>m</em> rows and <em>n</em> columns, such as :</p>
+<p>1 2 3</p>
+<p>4 5 6</p>
+<h3 id="def-measure">Measure<a class="headerlink" href="#def-measure" title="Permanent link">&para;</a></h3>
+<p>An object representing a measure in a rhythm.</p>
+<h3 id="def-method">Method<a class="headerlink" href="#def-method" title="Permanent link">&para;</a></h3>
+<p>An elementary function or part of a generic function defining rules for its behaviour depending on a type of argument. Defining a generic function amounts to defining at least one method.</p>
+<p>For instance, the OM+ function is made of four methods : 1. number + list / 2. list + number / 3. number + number / 4. list + list</p>
+<h3 id="def-midicent">Midicent<a class="headerlink" href="#def-midicent" title="Permanent link">&para;</a></h3>
+<p>A midicent is a unit representing one cent of the usual MIDI pitch unit, that is, a half-tone. For instance, a C4 corresponds to 60 in MIDI, and to 6000 midicents, C4# to 61, i.e. 6100 midicents, and so on.</p>
+<h3 id="def-modulo">Modulo<a class="headerlink" href="#def-modulo" title="Permanent link">&para;</a></h3>
+<p>In computing, the modulo operation finds the <strong>remainder</strong> of division of one number by another. If two numbers,  <strong>a</strong>  and  <strong>b</strong> , when divided by the same  <strong>n</strong> <strong>divisor</strong>, have the same remainder, they are <strong>"equal modulo  <strong>n</strong> ".</strong></p>
+<p>-&gt; If remainder ( <strong>a</strong>  /  <strong>n</strong> ) = remainder ( <strong>b</strong>  /  <strong>n</strong> ),  <strong>a</strong>  =  <strong>b</strong> , modulo  <strong>n</strong> .</p>
+<h3 id="def-ntomc">n-&gt;mc<a class="headerlink" href="#def-ntomc" title="Permanent link">&para;</a></h3>
+<p>Converts a note name or list of note names into corresponding midi cents values. The reference is the standard notation, where the medium C (6000 midicents) = C3.</p>
+<h3 id="def-name">Name<a class="headerlink" href="#def-name" title="Permanent link">&para;</a></h3>
+<p>The name of a group of files that can be thought of as the "same'' file</p>
+<h3 id="def-object">Object<a class="headerlink" href="#def-object" title="Permanent link">&para;</a></h3>
+<p>A thing provided with properties – characteristics and behaviour. An object is defined by a class and shares the same characteristics with other objects belonging to the same class.</p>
+<p>An exemplar of a class.</p>
+<p>For instance, the class of Note defines all possible notes by listing the characteristics and behaviors they can have. The object A4 is a particular note : it is an instance of the Class note, with particular versions of its characteristics. A note has a pitch. An A4 is a 440 Hz note.</p>
+<p>See also : Class, Instance, Object Oriented Programming.</p>
+<h3 id="def-object-oriented-programming">Object-Oriented programming<a class="headerlink" href="#def-object-oriented-programming" title="Permanent link">&para;</a></h3>
+<p>A programming paradigm using objects and their interactions to design applications and programs. Examples of Object-Oriented programming languages are Java, C++, SmallTalk and CLOS in CommonLisp.</p>
+<p>Main related concepts : Class, Object, Instance, Method, Inheritance, Abstraction</p>
+<h3 id="def-ofset">Offset<a class="headerlink" href="#def-ofset" title="Permanent link">&para;</a></h3>
+<p>Temporal position of an object.</p>
+<p><em>In a chord, each note can have a specific offset</em>.</p>
+<h3 id="def-om-function">OM Function<a class="headerlink" href="#def-om-function" title="Permanent link">&para;</a></h3>
+<p>A function that has been specifically designed for OpenMusic, and that doesn't belong to Lisp.</p>
+<h3 id="def-om-object">OM Object<a class="headerlink" href="#def-om-object" title="Permanent link">&para;</a></h3>
+<p>An object belonging to OpenMusic.</p>
+<h3 id="def-onset">Onset<a class="headerlink" href="#def-onset" title="Permanent link">&para;</a></h3>
+<p>The temporal position of a  <strong>chord</strong>  in a  <strong>chord-seq</strong></p>
+<h3 id="def-package">Package<a class="headerlink" href="#def-package" title="Permanent link">&para;</a></h3>
+<p>Contains functions or classes components belonging to a common category of programming items. Packages are provided at the installation of OM, but the can also be loaded dynamically or added by the user.</p>
+<h3 id="def-parentdirectory">Parent Directory<a class="headerlink" href="#def-parentdirectory" title="Permanent link">&para;</a></h3>
+<p>A parent directory is the directory in which a given directory is located. In an absolute path, the parent directoy is the predecessor of the current directory.</p>
+<h3 id="def-ptfunction">Partial Tracking<a class="headerlink" href="#def-ptfunction" title="Permanent link">&para;</a></h3>
+<p>Partial tracking is used in sound analysis. It is a means to spot the spectral peaks within a sound. Sinusoids with a given frequency and amplitude are spotted within successive and equal time segments.</p>
+<h3 id="def-patch">Patch<a class="headerlink" href="#def-patch" title="Permanent link">&para;</a></h3>
+<p><img alt="" src="../03-Environment/Workspace/Images/patch.icon.png" /></p>
+<p>A programming unit where objects and functions – boxes – are interconnected to build a musical algorithm, that is, a sequence of instructions. A patch can also be embedded as a box within another patch.</p>
+<h3 id="def-patcheditor">Patch Editor<a class="headerlink" href="#def-patcheditor" title="Permanent link">&para;</a></h3>
+<p>The inside of a patch where any programming is done. Double-click a patch to open it and access its editor.</p>
+<h3 id="def-persistance">Persistent object/document, Persistence<a class="headerlink" href="#def-persistance" title="Permanent link">&para;</a></h3>
+<p>A persistent object corresponds to a "real" file that is kept somewhere in the hard drive of the computer. Examples of persistent objects in OM are patches, maquettes, or global variables. The corresponding documents are kept in the Workspace folder. Conversely, a "non-persistent" object lays within a program but cannot be manipulated as an independent file.</p>
+<h3 id="def-predicate">Predicate<a class="headerlink" href="#def-predicate" title="Permanent link">&para;</a></h3>
+<p>A predicate verifies the property of a thing or a relation between two things. It has two possible answers : "true", and "false", that is, "t", or "nil" in Lisp.</p>
+<h3 id="def-recursion">Recursion<a class="headerlink" href="#def-recursion" title="Permanent link">&para;</a></h3>
+<p>A process of repeating objects in a self-similar way, like in a "mise en abyme". For instance, an (A B C D) list, where B = x(A), C = x(B), D = x(C), results from a recursion.</p>
+<p>A method of defining functions in which the function being defined is applied within its own definition.</p>
+<p>Familiar examples :</p>
+<ul>
+<li>
+<p><img alt="" src="../Definitions/vachequirit.icon.png" /></p>
+</li>
+<li>
+<p>the Fibonacci number sequence 1 ; 2 ; 3 ; 5 ; 8 ; 13 ; 21 ...</p>
+<p>F(n) = F(n − 1) + F(n − 2).</p>
+</li>
+</ul>
+<h3 id="def-relativepathname">Relative Pathname<a class="headerlink" href="#def-relativepathname" title="Permanent link">&para;</a></h3>
+<p>A relative pathname tells the location of a filesystem object relative to the directory <strong>in which the user is currently working</strong>.</p>
+<h3 id="def-rhythm-tree">Rhythm Tree<a class="headerlink" href="#def-rhythm-tree" title="Permanent link">&para;</a></h3>
+<p>A rhythm tree expresses a rhythmic structure as a list.</p>
+<p>This list is made of :</p>
+<ul>
+<li>a duration, or number of measures,</li>
+<li>a list of measures.</li>
+</ul>
+<p>Each measure is made of</p>
+<ul>
+<li>a time signature</li>
+<li>a list or proportions, or rhythmic values.</li>
+</ul>
+<p>For instance : (1 (((4 4) (1 1 2))) is a rhythm of one measure, signature 4/4, with two quarter and one half note (proportions = 1/4 1/4 2/4 = 1/4 1/4 1/2).</p>
+<p>The term of "tree" refers to a recusrive structure: each item in the proportions list can in turn be expressed as a duration with a list of subdivisions.</p>
+<p>For instance the second beat in our measure could be subdivided as follows : ((4 4) (1 (1 (2 3)) 2)).</p>
+<h3 id="def-score-object">Score Object<a class="headerlink" href="#def-score-object" title="Permanent link">&para;</a></h3>
+<p>An object refering to the common musical score domain : chord, note, voice, chord-seq, poly...</p>
+<h3 id="def-slot">Slot<a class="headerlink" href="#def-slot" title="Permanent link">&para;</a></h3>
+<p>In object oriented programming, a slot represents and attribute of a class. For instance, the class "note" in OM has 4 slots : pitch, duration, velocity, and MIDI channel.</p>
+<h3 id="def-string">String<a class="headerlink" href="#def-string" title="Permanent link">&para;</a></h3>
+<p>A characters chain between two inverted commas.</p>
+<h3 id="def-subclass">Subclass<a class="headerlink" href="#def-subclass" title="Permanent link">&para;</a></h3>
+<p>A subclass is derived from a preexisting class, by inheritance. In object-oriented programming, objects are defined by classes. New objects can be created from existing objects. As objects are defined by classes, classes can inherit other classes. Sub-classes inherit attributes and behavior of the pre-existing classes, or super-classes. Code is compartmentalized and reused by creating collections of attributes and behaviors called objects which can be based on previously created objects.</p>
+<h3 id="def-quantization">Subdivisions of the Whole Note<a class="headerlink" href="#def-quantization" title="Permanent link">&para;</a></h3>
+<p>Memento :</p>
+<p><img alt="" src="../08-Maquette/imagesmaquette/r.icon.png" />= 1, <img alt="" src="../08-Maquette/imagesmaquette/b.icon.png" /> = 2, <img alt="" src="../08-Maquette/imagesmaquette/n.icon.png" />= 4, <img alt="" src="../08-Maquette/imagesmaquette/16.icon.png" />= 8, <img alt="" src="../08-Maquette/imagesmaquette/32.icon.png" />= 16, <img alt="" src="../08-Maquette/imagesmaquette/641.icon.png" />= 32, <img alt="" src="../08-Maquette/imagesmaquette/128.icon.png" />= 64</p>
+<h3 id="def-temporalobject">Temporal object<a class="headerlink" href="#def-temporalobject" title="Permanent link">&para;</a></h3>
+<p>In a maquette, any object provided with an explicit or computable duration, such as an audio file, a chord object or a patch.</p>
+<p>See also : Maquette.</p>
+<h3 id="def-tempbox">TemporalBox<a class="headerlink" href="#def-tempbox" title="Permanent link">&para;</a></h3>
+<p>A TemporalBox refers to an object in a maquette : an instance, a patch, or another maquette.</p>
+<h3 id="def-user-evaluation">User Evaluation<a class="headerlink" href="#def-user-evaluation" title="Permanent link">&para;</a></h3>
+<p>A user evaluation triggers one or more internal evaluation of the box and of possible upstream boxes connected to it.</p>
+<h3 id="def-dynamic-library">User Library<a class="headerlink" href="#def-dynamic-library" title="Permanent link">&para;</a></h3>
+<p>A library from the User Libraries package, which has to be loaded by the user at a session.</p>
+<h3 id="def-voice">Voice<a class="headerlink" href="#def-voice" title="Permanent link">&para;</a></h3>
+<p>A sequence of chords with rhythmic structure.</p>
+<h3 id="def-workspace">Workspace<a class="headerlink" href="#def-workspace" title="Permanent link">&para;</a></h3>
+<p>OpenMusic's working environment. Each session starts with choosing a workspace, the equivalent of a desktop where programs are created and organized, and where items can be stored.</p>
+<h3 id="def-xml">XML<a class="headerlink" href="#def-xml" title="Permanent link">&para;</a></h3>
+<p>Extensible Markup Language. Works with most applications. Advised format.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../../ML2-EN/07-Operators/DSP/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Audio Signal">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Audio Signal
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../OM-Libraries/glossary/" class="md-footer__link md-footer__link--next" aria-label="Next: OM-Libraries">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                OM-Libraries
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.highlight", "content.code.copy"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
