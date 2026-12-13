@@ -22,8 +22,8 @@ OM may be used as a general purpose functional/object/visual programming languag
 ### Documentation
 
 - **[OpenMusic User Manual](https://openmusic-project.github.io/documentation/index.html)**
-- [Hints about MIDI setup](doc/midi)
-- [FluidSynth and OM](doc/fluid)
+- [Hints about MIDI setup](https://openmusic-project.github.io/documentation/OM-Documentation/11-MIDI/Intro/index.html)
+- [FluidSynth and OM](https://openmusic-project.github.io/documentation/OM-Documentation/FLUID/Intro/index.html)
 - [Reactive mode](doc/reactive)
 
 
