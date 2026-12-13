@@ -5,11 +5,12 @@
 
 The OpenMusic main documentation and user manuals:
 
-- [User Manual / QuickStart tutorials](https://openmusic-project.github.io/openmusic/doc/om-manual/OM-Documentation)
-- [OM Tutorials](https://openmusic-project.github.io/openmusic/doc/Tutorials/index)
+- [User Manual / QuickStart tutorials](https://openmusic-project.github.io/documentation/index.html)
+- [OM Tutorials](https://openmusic-project.github.io/documentation/OM-Tutorials/index.html)
 - [Libraries](http://support.ircam.fr/docs/om-libraries/main/) 
  
 
+<!--
 ### Other online doc
 
 Some older online tutorial pages:
@@ -17,6 +18,7 @@ Some older online tutorial pages:
 - [Zn Tutorial](http://recherche.ircam.fr/equipes/repmus/OpenMusic/user-doc/DocFiles/znTutorial/). Algebraic tools for music analysis and composition (by. M. Andreatta).
 - [L'analyse type Set Theorie dans Open Music](http://recherche.ircam.fr/equipes/repmus/Analyse/openmusic/om_set_theory.html)
 
+-->
 
 ### Other resources of interest
 
