@@ -571,6 +571,8 @@
       
         
       
+        
+      
     
     
     
@@ -1476,10 +1478,21 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#the-midishare-library" class="md-nav__link">
+  <a href="#score-player-selection" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The MidiShare Library
+        Score player selection
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#midi-setup-in-om-preferences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI setup in OM Preferences
       
     </span>
   </a>
@@ -1675,6 +1688,64 @@
             
           </ul>
         </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../FLUID/FLUID/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FluidSynth
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
       
     </li>
   
@@ -2513,10 +2584,21 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#the-midishare-library" class="md-nav__link">
+  <a href="#score-player-selection" class="md-nav__link">
     <span class="md-ellipsis">
       
-        The MidiShare Library
+        Score player selection
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#midi-setup-in-om-preferences" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MIDI setup in OM Preferences
       
     </span>
   </a>
@@ -2565,12 +2647,55 @@
 <p><a href="http://www.midi.org/aboutmidi/">http://www.midi.org/aboutmidi/</a></p>
 </div>
 <h2 id="midi-in-openmusic">MIDI in OpenMusic<a class="headerlink" href="#midi-in-openmusic" title="Permanent link">&para;</a></h2>
-<h3 id="the-midishare-library">The MidiShare Library<a class="headerlink" href="#the-midishare-library" title="Permanent link">&para;</a></h3>
-<p>In OpenMusic, musical objects are played or recorded with MIDI using the <strong>MidiShare library</strong>. In a basic configuration, MIDI messages are sent by OpenMusic via MidiShare to the default built-in MIDI device of the computer. However, other MIDI instruments, such as synthesizers, expanders, samplers can be connected to the application – see <a href="../MIDI-Playback/MIDI-Ports/">MIDI ports setup</a>).</p>
-<div class="admonition abstract">
-<p class="admonition-title">About MIDIShare</p>
-<p><a href="http://midishare.sourceforge.net/">http://midishare.sourceforge.net/</a></p>
-</div>
+<blockquote>
+<p>This information applies to OM v.6.12 and higher</p>
+</blockquote>
+<h3 id="score-player-selection">Score player selection<a class="headerlink" href="#score-player-selection" title="Permanent link">&para;</a></h3>
+<p><img src="../MIDI-Playback/images/box-menu.png" width="240px" align="right"></p>
+<p>It is possible to choose among different <strong>players</strong> for your score objects (chord, chord-seq, voice, etc.)  </p>
+<p>The selection of a player can be done using the <em>player</em> button <img src="../MIDI-Playback/images/player-button.png" width="25px" style="margin: 0px;"> on the tool-bar of the editors, or by right/ctrl-clicking the boxes and using the "Player" menu.</p>
+<p>Select the <strong>OM MIDI player</strong> to render the object via MIDI</p>
+<p><strong>Note:</strong> The //MIDI port mode// tab on the right allows to select a MIDI port to direct the MIDI output, to use the default MIDI port (as set in the Preferences) or to use individual notes' ports. </p>
+<p>=&gt; <em>Before to go any further in testing, check that your object(s) player selection is correct.</em></p>
+<h3 id="midi-setup-in-om-preferences">MIDI setup in OM Preferences<a class="headerlink" href="#midi-setup-in-om-preferences" title="Permanent link">&para;</a></h3>
+<p><img src="../MIDI-Playback/images/midi-prefs-612.png" width="300px" align="right"></p>
+<p>Most of the MIDI settings are in the <strong>MIDI</strong> tab of OM Preferences.</p>
+<p>When you change one of these options, push <strong>Apply</strong> in order to validate/apply the choice, and update the rest of the controls. </p>
+<p>The "Ports setup" button will allow you to set the routing of MIDI events to external MIDI devices and synthesizers. </p>
+<p><strong>You need to have a MIDI synthesizer or device running or connected to your system.</strong> </p>
+<ul>
+<li>
+<p><strong>Mac OSX</strong>: Apple stopped supporting MIDI playback since QuickTime X / MacOS 10.6.   <br />
+My personal pick for quick and easy testing and playback on MacOSX is <strong><a href="http://notahat.com/simplesynth/">SimpleSynth</a></strong>:  (free). Just set the MIDI source carefully (same as MIDI out in OM) and it should work immediately. </p>
+</li>
+<li>
+<p><strong>Windows</strong>: Windows contains a default MIDI synthesizer.</p>
+</li>
+</ul>
+<p>When you click on the setup button, the following dialog appears, which allows to select devices and synthesizers to connect to your MIDI ports.</p>
+<p><img alt="midisetup" src="../MIDI-Playback/images/portmidi-setup-612.png" /></p>
+<p>=&gt; <strong>Add in/out ports using the <code>+</code> button (remove them with the <code>-</code> buttons).</strong>  <br />
+For the moment you might be interested in <strong>one OUT port only (#0)</strong>.</p>
+<p>For each port a menu allows you to select any connected device or syhthesizer. 
+The contents of these menus depends the devices and synthesizers running and connected <em>when you started OM</em>.   <br />
+- You need to restart OM if you connect or start another synth or device.   <br />
+- The use of virtual MIDI buses (e.g. IAC buses on MacOSX -- see note below) allows to cope with this drawback (the IAC bus is always open, and you can connect/unconnect devices to/from it anytime). </p>
+<p><strong>Notes:</strong></p>
+<ul>
+<li>
+<p><strong>Your system may allow you to enable virtual MIDI buses (e.g. IAC buses on MacOSX).  <br />
+Virtual MIDI buses are convenient for they allow to abstract the device connection issues out from OM (e.g. connect port 0 to IAC bus 1 and then set IAC bus 1 as the input of your synthesizer).</strong>    <br />
+More info, for instance <a href="https://www.ableton.com/en/articles/using-virtual-MIDI-buses-live/">here</a> :)</p>
+</li>
+<li>
+<p>In the device lists you will see all detected MIDI synths or buses, including, for instance, the Max or the MicroPlayer MIDI inputs ("bm-microton" -- see picture above).    <br />
+You can therefore also play using MicroPlayer via MIDI (but in this case, it will not play microtones).</p>
+</li>
+<li>
+<p>Apparently non-UTF-8 characters in device names can make them not appear in the menu lists.</p>
+</li>
+</ul>
+<p>=&gt; <em><strong>Press OK to validate the settings.</strong></em></p>
 <h3 id="the-openmusic-midi-tools">The OpenMusic MIDI Tools<a class="headerlink" href="#the-openmusic-midi-tools" title="Permanent link">&para;</a></h3>
 <p>The MIDI classes and functions allow the control of the communication between OpenMusic and MIDI instruments or applications from OM patches.</p>
 <p>It includes MIDI data analysis, filter, conversion tools.</p>

@@ -571,6 +571,8 @@
       
         
       
+        
+      
     
     
     
@@ -1702,22 +1704,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#using-midishare-the-default-midi-player" class="md-nav__link">
+  <a href="#using-portmidi-the-default-midi-player" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Using MidiShare (The Default MIDI Player)
+        Using PortMidi (The Default MIDI Player)
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Using MidiShare (The Default MIDI Player)">
+    <nav class="md-nav" aria-label="Using PortMidi (The Default MIDI Player)">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#depitching-with-pitchwheel" class="md-nav__link">
+  <a href="#detuning-with-pitchwheel" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Depitching with PitchWheel
+        Detuning with PitchWheel
       
     </span>
   </a>
@@ -1851,6 +1853,64 @@
             
           </ul>
         </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+  
+    <a href="../../../FLUID/FLUID/" class="md-nav__link">
+      
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FluidSynth
+  
+
+    
+  </span>
+  
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
       
     </li>
   
@@ -2666,22 +2726,22 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#using-midishare-the-default-midi-player" class="md-nav__link">
+  <a href="#using-portmidi-the-default-midi-player" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Using MidiShare (The Default MIDI Player)
+        Using PortMidi (The Default MIDI Player)
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Using MidiShare (The Default MIDI Player)">
+    <nav class="md-nav" aria-label="Using PortMidi (The Default MIDI Player)">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#depitching-with-pitchwheel" class="md-nav__link">
+  <a href="#detuning-with-pitchwheel" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Depitching with PitchWheel
+        Detuning with PitchWheel
       
     </span>
   </a>
@@ -2731,14 +2791,14 @@
 </ul>
 </div>
 <p>Two possibilities exist to play microintervals in OM :</p>
-<h2 id="using-midishare-the-default-midi-player">Using MidiShare (The Default MIDI Player)<a class="headerlink" href="#using-midishare-the-default-midi-player" title="Permanent link">&para;</a></h2>
-<p>When playing microintervals, OpebnMusic uses a "trick" consisting in dispatching the notes on different MIDI channels depending on their micro-intervallic pitch.</p>
+<h2 id="using-portmidi-the-default-midi-player">Using PortMidi (The Default MIDI Player)<a class="headerlink" href="#using-portmidi-the-default-midi-player" title="Permanent link">&para;</a></h2>
+<p>When playing microintervals, OpenMusic uses a "trick" consisting in dispatching the notes on different MIDI channels depending on their micro-intervallic pitch.</p>
 <ul>
 <li>1/8 tones are sent to channel #2</li>
 <li>1/4 tones are sent to channel #3</li>
 <li>3/8 tones are sent to channel #4</li>
 </ul>
-<p>As a consequence, you just need to "depitch" the corresponding channels to the right values in order to obtain the right microintervalling rendering.</p>
+<p>As a consequence, you just need to "detune" the corresponding channels to the right values in order to obtain the right microintervalling rendering.</p>
 <div class="admonition info">
 <p class="admonition-title">See also</p>
 <ul>
@@ -2773,7 +2833,7 @@
 </ul>
 </div>
 </div>
-<h3 id="depitching-with-pitchwheel">Depitching with PitchWheel<a class="headerlink" href="#depitching-with-pitchwheel" title="Permanent link">&para;</a></h3>
+<h3 id="detuning-with-pitchwheel">Detuning with PitchWheel<a class="headerlink" href="#detuning-with-pitchwheel" title="Permanent link">&para;</a></h3>
 <p>The <strong>pitchweel</strong> function has more precision than pitchbend (this is the main difference between the two functions).</p>
 <p>The value range for the pitchwheel are 0 - 8192, which usually correspond to 1 tone pitch deviation.</p>
 <p>As a consequence, 1/8th tone corresponds to pitchwheel = 1024, 2/8th tones = 2048, and 3/8th tones = 3072.</p>
